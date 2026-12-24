@@ -225,6 +225,7 @@ tasks.matching { it.name == "prepareAppResources" }.configureEach {
 }
 
 // 실행 파일에 지금 macOS SDK 버전을 표시하고 다시 서명.
+// Intel의 jpackage는 서명하지 않으므로 안의 파일까지 먼저 서명.
 // macOS가 이 표시를 보고 단추, 스위치, 목록의 Liquid Glass 모양을 정하는데 jpackage의 실행 파일에는 옛 버전이 적혀 있음.
 // shortcut: 임시 서명만 지원, Developer ID로 배포할 때 서명 인증서를 받도록 변경.
 tasks.matching { it.name == "createDistributable" }.configureEach {
@@ -232,16 +233,22 @@ tasks.matching { it.name == "createDistributable" }.configureEach {
     val app = layout.buildDirectory.dir("compose/binaries/main/app/DawnExpedition.app")
     val folder = temporaryDir
     val commands = objects.newInstance<Commands>().operations
+    val allowed = listOf("allow-jit", "allow-unsigned-executable-memory", "disable-library-validation")
     doLast {
         if (!isMac) return@doLast
         val root = app.get().asFile
         val launcher = root.resolve("Contents/MacOS/DawnExpedition")
         val marked = folder.resolve("DawnExpedition")
         val entitlements = folder.resolve("entitlements.plist")
+        entitlements.writeText(
+            allowed.joinToString("", "<plist version=\"1.0\"><dict>", "</dict></plist>") {
+                "<key>com.apple.security.cs.$it</key><true/>"
+            },
+        )
         val script =
             """
             set -e
-            codesign -d --entitlements "$3" --xml "$1"
+            codesign --verify "$1" 2>/dev/null || codesign --force --deep --sign - "$1"
             vtool -set-build-version macos 11.0 "$(xcrun --sdk macosx --show-sdk-version)" -replace -output "$4" "$2"
             cp "$4" "$2"
             codesign --force --options runtime --entitlements "$3" --sign - "$1"
