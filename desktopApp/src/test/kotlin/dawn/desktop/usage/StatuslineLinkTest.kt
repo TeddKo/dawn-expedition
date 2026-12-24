@@ -19,6 +19,9 @@ import kotlin.test.assertFailsWith
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
+/** Windows PowerShell 5.1이 스크립트의 한글 경로를 바로 읽는 데 필요한 표시. */
+private val BOM = Char(0xFEFF).toString()
+
 class StatuslineLinkTest {
     private val root = Files.createTempDirectory("statusline 시험 o'b ")
     private val settings = root.resolve("claude").resolve("settings.json")
@@ -388,7 +391,7 @@ class StatuslineLinkTest {
             val link = StatuslineLink(settings, appDir, true, gitBash)
             link.connect()
             val script = root.resolve(if (gitBash == null) "run.ps1" else "run.sh")
-            script.writeText(command())
+            script.writeText((if (gitBash == null) BOM else "") + command())
 
             val (exit, output) = execute(shell + script.toString(), input)
 
