@@ -1,0 +1,165 @@
+{
+ "_rule": "보통부터 중간보스에 더해지는 체력 50% 이하 국면(mid)과 어려움부터 정예가 하나씩 갖는 특징(elite). mid의 name은 bosses.json의 중간보스와 같음.",
+ "mid": [
+  {
+   "name": "외눈 늑대 가르무",
+   "skills": [
+    {
+     "name": "피 냄새 사냥",
+     "effect": "6초마다 뒷줄에 5초 동안 초당 35% 지속 피해. 해로운 효과 제거로 풀림",
+     "below": 50,
+     "fx": {
+      "shape": "slash",
+      "tone": "blood",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  },
+  {
+   "name": "수정 전갈 카르샤",
+   "skills": [
+    {
+     "name": "수정 탈피",
+     "effect": "10초마다 6초 동안 공격력이 낮은 타격은 껍질에 막혀 피해 -60%",
+     "below": 50,
+     "fx": {
+      "shape": "shield",
+      "tone": "crystal",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  },
+  {
+   "name": "불의 투사 브란덱",
+   "skills": [
+    {
+     "name": "끓는 투지",
+     "effect": "4초마다 공격 +25%, 최대 +150%",
+     "below": 50,
+     "fx": {
+      "shape": "aura",
+      "tone": "flame",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  },
+  {
+   "name": "익사한 근위대장 로엔",
+   "skills": [
+    {
+     "name": "맹세의 반격",
+     "effect": "8초마다 6초 동안 받은 피해의 60%를 되돌림",
+     "below": 50,
+     "fx": {
+      "shape": "shield",
+      "tone": "water",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  },
+  {
+   "name": "서리 거인 호른가르",
+   "skills": [
+    {
+     "name": "빙벽 붕괴",
+     "effect": "두 팔을 치켜든 뒤 팀 전체에 500% 피해. 무력화하면 취소",
+     "below": 50,
+     "telegraph": true,
+     "fx": {
+      "shape": "quake",
+      "tone": "ice",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  },
+  {
+   "name": "그림자 기사 카드렌",
+   "skills": [
+    {
+     "name": "그림자 족쇄",
+     "effect": "7초마다 아군 둘에게 6초 동안 초당 45% 지속 피해. 해로운 효과 제거로 풀림",
+     "below": 50,
+     "fx": {
+      "shape": "bind",
+      "tone": "dark",
+      "size": 3,
+      "count": 2,
+      "detail": "sparks"
+     }
+    }
+   ]
+  }
+ ],
+ "elite": [
+  {
+   "name": "굶주린 송곳니",
+   "effect": "5초마다 뒷줄에 4초 동안 초당 55% 지속 피해",
+   "fx": {
+    "shape": "slash",
+    "tone": "blood",
+    "size": 3,
+    "count": 2,
+    "detail": "sparks"
+   }
+  },
+  {
+   "name": "단단한 껍질",
+   "effect": "10초마다 6초 동안 공격력이 낮은 타격은 껍질에 막혀 피해 -60%",
+   "fx": {
+    "shape": "shield",
+    "tone": "crystal",
+    "size": 3,
+    "count": 2,
+    "detail": "sparks"
+   }
+  },
+  {
+   "name": "가시 외피",
+   "effect": "10초마다 6초 동안 받은 피해의 60%를 되돌림",
+   "fx": {
+    "shape": "shield",
+    "tone": "steel",
+    "size": 3,
+    "count": 2,
+    "detail": "sparks"
+   }
+  },
+  {
+   "name": "폭주",
+   "effect": "6초마다 공격 +65%, 최대 +260%",
+   "fx": {
+    "shape": "aura",
+    "tone": "flame",
+    "size": 3,
+    "count": 2,
+    "detail": "sparks"
+   }
+  },
+  {
+   "name": "휩쓸기",
+   "effect": "8초마다 팀 전체에 220% 피해",
+   "fx": {
+    "shape": "wave",
+    "tone": "dark",
+    "size": 3,
+    "count": 2,
+    "detail": "sparks"
+   }
+  }
+ ]
+}

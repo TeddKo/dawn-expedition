@@ -1,0 +1,4 @@
+{"id":"e","timestamp":"2020-01-20T11:00:00.000Z","parentId":null,"type":"session.start","data":{"sessionId":"s","version":1,"copilotVersion":"0.0.0"}}
+{"id":"e","timestamp":"2020-01-20T11:00:00.000Z","parentId":null,"type":"assistant.message","data":{"messageId":"a","apiCallId":"c1","model":"gpt-test","outputTokens":4,"chunkIndex":0,"chunkCount":2}}
+{"id":"e","timestamp":"2020-01-20T11:00:00.000Z","parentId":null,"type":"assistant.message","data":{"messageId":"b","apiCallId":"c1","model":"gpt-test","outputTokens":4,"chunkIndex":1,"chunkCount":2}}
+{"id":"e","timestamp":"2020-01-20T11:00:00.000Z","parentId":null,"type":"session.shutdown","data":{"shutdownType":"routine","modelMetrics":{"gpt-test":{"requests":{"count":1},"usage":{"inputTokens":20,"outputTokens":7,"cacheReadTokens":5,"cacheWriteTokens":1}}}}}

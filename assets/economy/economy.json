@@ -1,0 +1,161 @@
+{
+  "days": 730,
+  "horizon": 365,
+  "starlight": {"per_day": 100, "tokens": 2000000, "weekdays": 5},
+  "tickets": {"max": 10, "starlight": 25, "weekly": 3},
+  "level": {"xp": [2, 1.4], "caps": [60, 80, 100, 120]},
+  "stages": {"per_difficulty": 120, "total": 480, "region": 20, "half_region": 10},
+  "enemy": {"growth": [1.04, 1.02, 1.014, 1.012], "power": 1.55, "boss": 1.35, "mid_boss": 1.15},
+  "hero": {
+    "xp_per_hour": 3,
+    "xp_growth": 1.02,
+    "xp_stage_cap": 120,
+    "level_growth": 1.06,
+    "bonus": [[30, 1.69], [15, 1.3]],
+    "region_bonus": 0.1
+  },
+  "pet": {
+    "level_growth": 1.06,
+    "bonus": [[30, 1.69], [10, 1.3]],
+    "xp_share": [1, 0.4, 0.4],
+    "difficulty_xp_bonus": 0.5,
+    "open_stages": [1, 5, 15]
+  },
+  "monster": {"open_level": 10, "power": 0.8, "xp_share": 0.3},
+  "gold": {
+    "base": 60,
+    "growth": 1.045,
+    "hunt_hours": 24,
+    "sale_hours": 2,
+    "dungeon_hours": 6,
+    "dungeon_after_stage": 20
+  },
+  "split": {"training": 0.35, "equipment": 0.3, "village": 0.25, "supplies": 0.1},
+  "training": {"cost": 28.4, "growth": 1.0123, "power": 0.0052},
+  "enhance": {
+    "slots": 8,
+    "cost": 0.4,
+    "growth": 1.15,
+    "odds": [[10, 1], [15, 0.6], [null, 0.45]],
+    "caps": [20, 25, 30, 35],
+    "power": 0.01
+  },
+  "facility": {
+    "count": 8,
+    "steps": [3, 6, 8, 10],
+    "open_stages": [1, 31, 61, 121, 161, 201, 241, 301, 361, 421],
+    "cost": [2, 7],
+    "stage_floor": 12,
+    "work_bonus": 0.04
+  },
+  "project": {"cost": 20, "growth": 1.1, "kinds": 3, "big": 2, "equipment_share": 0.3},
+  "work": {
+    "first_slots": 2,
+    "max_slots": 8,
+    "rate": 0.04,
+    "aptitude": 1.2,
+    "quality": 0.9525,
+    "hours": 24,
+    "cap": 0.6
+  },
+  "features": [
+    {"name": "동료 둘째 자리", "stage": 5},
+    {"name": "별의 탑과 장비 강화", "stage": 10},
+    {"name": "동료 셋째 자리", "stage": 15},
+    {"name": "던전", "stage": 21},
+    {"name": "마물과 일터", "level": 10}
+  ],
+  "sinks": {
+    "training": {"name": "팀 단련"},
+    "equipment": {"name": "장비"},
+    "village": {"name": "마을 재건"},
+    "project": {"name": "마을 사업"},
+    "supplies": {"name": "마물, 스킬, 소모품"}
+  },
+  "jobs": {
+    "times": {"새벽": 3, "낮": 9, "저녁": 3, "밤": 9},
+    "weather": {"맑음": 1, "비": 1, "비가 갠 뒤": 1, "눈": 1, "안개": 1, "폭풍": 1},
+    "news": {"평범한 날": 1, "장날": 1, "새 광맥": 1, "축제": 1},
+    "list": [
+      {"name": "광산 채굴", "aptitude": "힘", "rate": 1, "when": [[{"news": "새 광맥"}, 1.5]]},
+      {
+        "name": "짐 나르기",
+        "aptitude": "힘",
+        "rate": 1.1,
+        "when": [[{"weather": "맑음"}, 1.3], [{"weather": "비"}, 0.7]]
+      },
+      {
+        "name": "시장 장사",
+        "aptitude": "눈치",
+        "rate": 1,
+        "when": [[{"weather": "맑음", "times": "낮"}, 1.4], [{"news": "장날"}, 2], [{"times": "밤"}, 0.6]]
+      },
+      {"name": "야간 경비", "aptitude": "눈치", "rate": 1, "when": [[{"times": "밤"}, 1.4], [{"times": "낮"}, 0.5]]},
+      {
+        "name": "거리 공연",
+        "aptitude": "매력",
+        "rate": 1,
+        "when": [[{"times": "저녁"}, 1.4], [{"news": "축제"}, 2], [{"weather": "비"}, 0.5]]
+      },
+      {
+        "name": "구걸",
+        "aptitude": "매력",
+        "rate": 0.5,
+        "jackpot": {"chance": 0.02, "hours": 20},
+        "when": [[{"news": "장날"}, 2.1], [{"news": "축제"}, 2.1], [{"weather": "비"}, 0.5]]
+      },
+      {
+        "name": "약초 캐기",
+        "aptitude": "인내",
+        "rate": 0.9,
+        "when": [[{"weather": "비가 갠 뒤"}, 1.65], [{"weather": "눈"}, 0.6]]
+      },
+      {
+        "name": "낚시",
+        "aptitude": "재주",
+        "rate": 0.9,
+        "when": [[{"times": "새벽"}, 1.5], [{"weather": "안개"}, 1.5], [{"weather": "폭풍"}, 0.5]]
+      }
+    ]
+  },
+  "trade": {"sell_rate": 0.1, "market_bonus": 0.2, "best_material_price": 1.3, "craft_discount": 0.3},
+  "items": [
+    {"name": "일반 장비", "price": 0.2},
+    {"name": "희귀 장비", "price": 0.8, "combine": {"from": "일반 장비", "count": 3, "fee": 0.05}},
+    {"name": "영웅 장비", "price": 3, "combine": {"from": "희귀 장비", "count": 3, "fee": 0.15}},
+    {"name": "전설 장비", "price": 40},
+    {"name": "신화 장비", "sellable":false, "combine": {"from": "전설 장비", "count": 3, "fee": 20}},
+    {"name": "나무 부적", "price": 0.1, "craft":true},
+    {"name": "은 부적", "price": 0.3, "craft":true},
+    {"name": "금 부적", "price": 0.8, "craft":true}
+  ],
+  "signals": {
+    "surplus_hours": 48,
+    "surplus_days": 7,
+    "window": 30,
+    "top_share": 0.6,
+    "dead_days": 30,
+    "dead_share": 0.02,
+    "new_days": 14,
+    "job_max": 0.4,
+    "job_min": 0.05,
+    "drift": 0.2
+  },
+  "not_modeled": [
+    "등대와 꾸미기 지출",
+    "새 땅이 주는 새것과 사업",
+    "마을 사업의 완성 효과",
+    "토큰을 쓰지 않는 사람",
+    "재련, 합성, 제작, 룬, 스킬 수련 지출",
+    "물약, 먹이, 작업 도구의 가격",
+    "재료 시세(가격이 정해지지 않음)",
+    "일꾼마다 다른 적성과 자질, 부산물"
+  ],
+  "targets": [
+    {"name": "하루 20만 토큰", "tokens": 200000, "clear": [43, 153, 305, 350], "village": 313},
+    {"name": "하루 2백만 토큰", "tokens": 2000000, "clear": [39, 143, 244, 324], "village": 256},
+    {"name": "하루 1천만 토큰", "tokens": 10000000, "clear": [35, 120, 200, 257], "village": 212},
+    {"name": "하루 5천만 토큰", "tokens": 50000000, "clear": [28, 94, 164, 197], "village": 170},
+    {"name": "하루 2억 토큰", "tokens": 200000000, "clear": [20, 59, 96, 118], "village": 109}
+  ]
+}

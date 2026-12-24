@@ -1,0 +1,171 @@
+{
+ "mid": [
+  {"name":"외눈 늑대 가르무","art":"mid-forest","land":"속삭이는 숲","skills":[
+    {"name":"뒷줄 도약","effect":"뒷줄 하나에 180% 피해와 출혈 4초","fx":{"shape":"slash","tone":"blood","size":3,"count":2,"detail":"leaves"}},
+    {"name":"외눈 노려보기","effect":"뒷줄 하나를 점찍어 6초 동안 그 아군이 받는 피해 +15%","fx":{"shape":"mark","tone":"dark","size":3,"count":1,"detail":"none"}},
+    {"name":"피 냄새 광란","effect":"잠시 숨을 고른 뒤 팀 전체에 220% 피해와 출혈 4초. 무력화하면 취소","fx":{"shape":"vortex","tone":"blood","size":4,"count":3,"detail":"leaves","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"수정 전갈 카르샤","art":"mid-canyon","land":"수정 협곡","skills":[
+    {"name":"튕겨 내는 껍질","effect":"6초 동안 공격력이 낮은 타격은 껍질에 막혀 피해 -60%","fx":{"shape":"shield","tone":"crystal","size":3,"count":3,"detail":"shards"}},
+    {"name":"집게 협공","effect":"하나에 210% 피해","fx":{"shape":"thrust","tone":"crystal","size":3,"count":2,"detail":"shards","shake":true}},
+    {"name":"수정 독침 폭우","effect":"꼬리를 높이 든 뒤 팀 전체에 230% 피해. 무력화하면 취소","fx":{"shape":"rain","tone":"crystal","size":4,"count":7,"detail":"shards","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"불의 투사 브란덱","art":"mid-volcano","land":"잿빛 화산","skills":[
+    {"name":"달아오르는 투지","effect":"8초마다 공격 +10%, 최대 +50%","fx":{"shape":"aura","tone":"flame","size":3,"count":3,"detail":"embers"}},
+    {"name":"불주먹 연타","effect":"하나에 70% 피해를 3번","fx":{"shape":"burst","tone":"flame","size":3,"count":3,"detail":"embers","shake":true}},
+    {"name":"투사의 마지막 판","effect":"두 주먹에 불을 모은 뒤 팀 전체에 260% 피해. 무력화하면 취소","fx":{"shape":"quake","tone":"flame","size":4,"count":2,"detail":"embers","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"익사한 근위대장 로엔","art":"mid-drowned","land":"가라앉은 왕도","skills":[
+    {"name":"되받아치기","effect":"4초 동안 맞을 때마다 때린 적에게 40% 피해","fx":{"shape":"slash","tone":"steel","size":3,"count":1,"detail":"bubbles"}},
+    {"name":"젖은 방패 밀치기","effect":"앞줄에 80% 피해와 0.5초 멈춤","fx":{"shape":"wave","tone":"water","size":3,"count":1,"detail":"bubbles","shake":true}},
+    {"name":"근위대 최후 돌격","effect":"창을 겨눈 뒤 팀 전체에 240% 피해. 무력화하면 취소","fx":{"shape":"thrust","tone":"water","size":4,"count":5,"detail":"bubbles","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"서리 거인 호른가르","art":"mid-frost","land":"서리 성채","skills":[
+    {"name":"빙판 구르기","effect":"앞줄에 90% 피해와 행동 간격 +15% 4초","fx":{"shape":"quake","tone":"ice","size":3,"count":2,"detail":"snow","shake":true}},
+    {"name":"언 입김","effect":"팀 전체에 70% 피해와 공격 -8% 4초","fx":{"shape":"breath","tone":"ice","size":3,"count":1,"detail":"snow"}},
+    {"name":"성채 무너뜨리기","effect":"두 팔을 치켜든 뒤 팀 전체에 280% 피해, 앞줄은 1초 멈춤. 무력화하면 취소","fx":{"shape":"burst","tone":"ice","size":4,"count":4,"detail":"shards","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"그림자 기사 카드렌","art":"mid-night","land":"밤의 성","skills":[
+    {"name":"그림자 베끼기","effect":"메인 환수를 그림자로 베껴 10초 동안 함께 싸우게 함","fx":{"shape":"summon","tone":"dark","size":3,"count":1,"detail":"smoke","flash":true}},
+    {"name":"검은 일섬","effect":"하나에 240% 피해","fx":{"shape":"slash","tone":"dark","size":3,"count":1,"detail":"smoke","shake":true}},
+    {"name":"빛 없는 맹세","effect":"검을 땅에 꽂은 뒤 팀 전체에 250% 피해. 무력화하면 취소","fx":{"shape":"beam","tone":"dark","size":4,"count":3,"detail":"runes","shake":true,"flash":true},"telegraph":true}]}
+ ],
+ "land": [
+  {"name":"썩은 고목왕 오르드","art":"land-forest","land":"속삭이는 숲","skills":[
+    {"name":"뿌리 젖줄","effect":"6초 동안 초당 체력 2% 회복. 화상과 회복 감소로 줄일 수 있음","fx":{"shape":"aura","tone":"forest","size":3,"count":3,"detail":"leaves"},"borrowable":true},
+    {"name":"썩은 가지 휘두르기","effect":"앞줄에 100% 피해와 회복 감소 3초","fx":{"shape":"slash","tone":"forest","size":3,"count":2,"detail":"leaves","shake":true}},
+    {"name":"천년 낙엽 폭풍","effect":"뿌리를 뽑아 올린 뒤 팀 전체에 230% 피해. 무력화하면 취소","fx":{"shape":"vortex","tone":"forest","size":4,"count":6,"detail":"leaves","shake":true,"flash":true},"telegraph":true},
+    {"name":"고목의 가시 군세","effect":"썩은 묘목 셋이 솟아 8초 동안 무작위 아군에게 30% 피해를 4번","fx":{"shape":"summon","tone":"forest","size":4,"count":3,"detail":"bones","flash":true},"below":50}]},
+  {"name":"거울 마녀 베리엘라","art":"land-canyon","land":"수정 협곡","skills":[
+    {"name":"거울 분신","effect":"분신 둘을 만들어 10초 동안 함께 공격","fx":{"shape":"summon","tone":"crystal","size":3,"count":2,"detail":"shards"},"borrowable":true},
+    {"name":"깨진 상의 칼끝","effect":"하나에 190% 피해","fx":{"shape":"shot","tone":"crystal","size":3,"count":3,"detail":"shards"}},
+    {"name":"만 개의 거울상","effect":"거울을 둥글게 세운 뒤 팀 전체에 250% 피해. 무력화하면 취소","fx":{"shape":"beam","tone":"light","size":4,"count":6,"detail":"shards","shake":true,"flash":true},"telegraph":true},
+    {"name":"뒤집힌 얼굴","effect":"팀 전체의 이로운 효과를 하나씩 빼앗고 60% 피해","fx":{"shape":"mark","tone":"crystal","size":4,"count":4,"detail":"sparks","flash":true},"below":50}]},
+  {"name":"잿불 용 이그라드","art":"land-volcano","land":"잿빛 화산","skills":[
+    {"name":"십 초의 불숨","effect":"10초마다 팀 전체에 80% 피해와 화상 3초. 보호막으로 견딤","fx":{"shape":"breath","tone":"flame","size":3,"count":1,"detail":"embers","shake":true},"borrowable":true},
+    {"name":"꼬리 쓸기","effect":"앞줄에 120% 피해","fx":{"shape":"slash","tone":"flame","size":3,"count":1,"detail":"smoke","shake":true}},
+    {"name":"화산 삼키기","effect":"숨을 크게 들이쉰 뒤 팀 전체에 280% 피해. 무력화하면 취소","fx":{"shape":"burst","tone":"flame","size":4,"count":8,"detail":"embers","shake":true,"flash":true},"telegraph":true},
+    {"name":"불씨 유성","effect":"타는 돌이 떨어져 무작위 아군에게 45% 피해를 5번","fx":{"shape":"rain","tone":"flame","size":4,"count":5,"detail":"smoke","shake":true},"below":50}]},
+  {"name":"물에 잠긴 여왕 세르피나","art":"land-drowned","land":"가라앉은 왕도","skills":[
+    {"name":"익사의 표식","effect":"체력이 가장 낮은 아군에게 5초 동안 초당 40% 지속 피해. 집중 치유로 견딤","fx":{"shape":"mark","tone":"water","size":3,"count":1,"detail":"bubbles"},"borrowable":true},
+    {"name":"왕홀의 낙뢰","effect":"하나에 200% 피해와 1초 멈춤","fx":{"shape":"bolt","tone":"thunder","size":3,"count":3,"detail":"sparks","flash":true}},
+    {"name":"가라앉는 왕도","effect":"왕홀을 치켜든 뒤 팀 전체에 240% 피해, 행동 간격 +20% 4초. 무력화하면 취소","fx":{"shape":"wave","tone":"water","size":4,"count":4,"detail":"bubbles","shake":true,"flash":true},"telegraph":true},
+    {"name":"여왕의 소용돌이","effect":"팀 전체에 90% 피해, 뒷줄을 앞으로 끌어냄","fx":{"shape":"vortex","tone":"water","size":4,"count":2,"detail":"runes","shake":true},"below":50}]},
+  {"name":"얼어붙은 성녀 에일린","art":"land-frost","land":"서리 성채","skills":[
+    {"name":"차례로 얼리기","effect":"아군 하나를 1.5초 얼림, 4초마다 다음 아군. 해로운 효과 제거로 풀림","fx":{"shape":"bind","tone":"ice","size":3,"count":2,"detail":"snow"},"borrowable":true},
+    {"name":"얼음 성가","effect":"팀 전체에 75% 피해","fx":{"shape":"wave","tone":"ice","size":3,"count":3,"detail":"notes"}},
+    {"name":"멈춘 새벽 기도","effect":"두 손을 모은 뒤 팀 전체에 230% 피해와 1.5초 얼림. 무력화하면 취소","fx":{"shape":"beam","tone":"ice","size":4,"count":1,"detail":"snow","shake":true,"flash":true},"telegraph":true},
+    {"name":"서리 성녀의 눈물","effect":"체력 12% 회복, 팀 전체에 8초 동안 초당 12% 지속 피해","fx":{"shape":"rain","tone":"ice","size":4,"count":8,"detail":"snow","flash":true},"below":50}]},
+  {"name":"별을 삼킨 재상 모르벤","art":"land-night","land":"밤의 성","skills":[
+    {"name":"속성 봉인","effect":"같은 속성 환수의 고유 기술을 6초 동안 막음","fx":{"shape":"bind","tone":"dark","size":3,"count":3,"detail":"runes"},"borrowable":true},
+    {"name":"재상의 별가시","effect":"하나에 220% 피해","fx":{"shape":"bolt","tone":"gold","size":3,"count":3,"detail":"stars"}},
+    {"name":"삼킨 별 토하기","effect":"입을 벌려 빛을 모은 뒤 팀 전체에 290% 피해. 무력화하면 취소","fx":{"shape":"burst","tone":"gold","size":4,"count":8,"detail":"stars","shake":true,"flash":true},"telegraph":true},
+    {"name":"밤의 칙령","effect":"팀 전체에 100% 피해와 신성력 30 감소","fx":{"shape":"mark","tone":"dark","size":4,"count":6,"detail":"pages","flash":true},"below":50}]}
+ ],
+ "belmor": {"name":"벨모어","art":"belmor","gates": [
+  {"name":"꺼진 하늘","skills":[
+    {"name":"빌려 온 속성","effect":"8초마다 속성을 바꾸고 자신에게 보호막 10%","fx":{"shape":"aura","tone":"gold","size":3,"count":5,"detail":"stars"}},
+    {"name":"어두운 유성우","effect":"팀 전체에 95% 피해","fx":{"shape":"rain","tone":"dark","size":4,"count":7,"detail":"stars","shake":true}},
+    {"name":"별 없는 천장","effect":"하늘을 끌어내린 뒤 팀 전체에 270% 피해. 무력화하면 취소","fx":{"shape":"quake","tone":"dark","size":4,"count":3,"detail":"stars","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"옛 원정대","skills":[
+    {"name":"떠난 동료 부르기","effect":"지역 보스 셋의 그림자가 차례로 나와 특징 하나씩을 씀","fx":{"shape":"summon","tone":"dark","size":4,"count":3,"detail":"smoke","flash":true}},
+    {"name":"옛 대열","effect":"6초 동안 팀 피해 -30%, 그림자가 앞을 막음","fx":{"shape":"shield","tone":"dark","size":3,"count":4,"detail":"runes"}},
+    {"name":"함께 걷던 길","effect":"그림자들이 발을 맞춘 뒤 팀 전체에 260% 피해. 무력화하면 취소","fx":{"shape":"wave","tone":"dark","size":4,"count":6,"detail":"bones","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"마지막 등불","skills":[
+    {"name":"꺼진 등불 휘두르기","effect":"하나에 260% 피해","fx":{"shape":"slash","tone":"gold","size":3,"count":1,"detail":"smoke","shake":true}},
+    {"name":"삼킨 빛의 눈물","effect":"체력 8% 회복, 팀 전체에 60% 피해","fx":{"shape":"heal","tone":"dark","size":3,"count":3,"detail":"stars"}},
+    {"name":"영원한 밤","effect":"등불을 덮은 뒤 팀 전체에 300% 피해. 무력화하면 취소","fx":{"shape":"vortex","tone":"dark","size":4,"count":8,"detail":"stars","shake":true,"flash":true},"telegraph":true},
+    {"name":"첫 원정대장의 후회","effect":"별이 하나씩 켜지며 팀 공격 +5%, 벨모어는 팀 전체에 100% 피해","fx":{"shape":"beam","tone":"gold","size":4,"count":6,"detail":"stars","flash":true},"below":50}]}
+ ]},
+ "dungeon": [
+  {"name":"금을 먹는 자 골드모우","art":"dungeon-gold","skills":[
+    {"name":"금화 토하기","effect":"무작위 아군에게 45% 피해를 5번","fx":{"shape":"shot","tone":"gold","size":3,"count":5,"detail":"coins"}},
+    {"name":"황금 뱃살","effect":"8초 동안 자신에게 보호막 18%","fx":{"shape":"shield","tone":"gold","size":3,"count":3,"detail":"coins"}},
+    {"name":"광산 통째 삼키기","effect":"턱을 벌린 뒤 팀 전체에 220% 피해. 무력화하면 취소","fx":{"shape":"vortex","tone":"gold","size":4,"count":6,"detail":"coins","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"녹슨 거신 바르칸","art":"dungeon-forge","skills":[
+    {"name":"녹슨 망치","effect":"앞줄에 130% 피해와 0.5초 멈춤","fx":{"shape":"quake","tone":"steel","size":3,"count":2,"detail":"sparks","shake":true}},
+    {"name":"쇳가루 분진","effect":"팀 전체에 65% 피해와 4초 동안 공격 -10%","fx":{"shape":"breath","tone":"steel","size":3,"count":1,"detail":"shards"}},
+    {"name":"대장간 대폭발","effect":"화로를 연 뒤 팀 전체에 250% 피해. 무력화하면 취소","fx":{"shape":"burst","tone":"flame","size":4,"count":7,"detail":"sparks","shake":true,"flash":true},"telegraph":true}]},
+  {"name":"책벌레 여왕 리브라","art":"dungeon-library","skills":[
+    {"name":"금지된 낭독","effect":"팀 전체의 신성력 25 감소","fx":{"shape":"wave","tone":"dark","size":3,"count":3,"detail":"pages"}},
+    {"name":"종잇날 떼","effect":"무작위 아군에게 35% 피해를 6번","fx":{"shape":"swarm","tone":"steel","size":3,"count":8,"detail":"pages"}},
+    {"name":"마지막 장 덮기","effect":"두꺼운 책을 펼친 뒤 팀 전체에 240% 피해. 무력화하면 취소","fx":{"shape":"bind","tone":"gold","size":4,"count":4,"detail":"pages","shake":true,"flash":true},"telegraph":true}]}
+ ],
+ "tower": [
+  {"name":"계단지기 토벤","art":"tower-10","floor":10,"trial":"조건 없음","skills":[
+    {"name":"등잔 내려치기","effect":"하나에 180% 피해","fx":{"shape":"burst","tone":"gold","size":3,"count":1,"detail":"embers"}},
+    {"name":"계단 흔들기","effect":"앞줄에 80% 피해","fx":{"shape":"quake","tone":"gold","size":3,"count":2,"detail":"shards","shake":true}}]},
+  {"name":"가시 정원사 벨라돈","art":"tower-20","floor":20,"trial":"치유 효과 절반","skills":[
+    {"name":"가지 치는 낫","effect":"하나에 210% 피해와 회복 감소 4초","fx":{"shape":"slash","tone":"forest","size":3,"count":2,"detail":"leaves"}},
+    {"name":"장미 덩굴 울타리","effect":"팀 전체에 55% 피해와 출혈 4초","fx":{"shape":"bind","tone":"blood","size":3,"count":4,"detail":"leaves"}}]},
+  {"name":"거울 속 당직자","art":"tower-30","floor":30,"trial":"같은 역할 구성의 적","skills":[
+    {"name":"비친 대열","effect":"우리 팀의 역할을 본뜬 그림자를 10초 동안 세움","fx":{"shape":"summon","tone":"crystal","size":3,"count":4,"detail":"shards","flash":true}},
+    {"name":"되비침","effect":"4초 동안 받은 피해의 20%를 되돌림","fx":{"shape":"shield","tone":"light","size":3,"count":2,"detail":"shards"}}]},
+  {"name":"첨탑의 바람잡이","art":"tower-40","floor":40,"trial":"두 속성만 고유 기술","skills":[
+    {"name":"골라 치는 벼락","effect":"허락되지 않은 속성 하나에 230% 피해","fx":{"shape":"bolt","tone":"thunder","size":3,"count":2,"detail":"sparks","flash":true}},
+    {"name":"첨탑 돌풍","effect":"팀 전체에 80% 피해","fx":{"shape":"vortex","tone":"wind","size":3,"count":3,"detail":"feathers","shake":true}}]},
+  {"name":"침묵의 사서 오딜","art":"tower-50","floor":50,"trial":"원정대장 스킬 봉인","skills":[
+    {"name":"쉿 하는 손짓","effect":"원정대장의 스킬을 6초 동안 막음","fx":{"shape":"mark","tone":"dark","size":3,"count":1,"detail":"pages"}},
+    {"name":"떨어지는 서가","effect":"앞줄에 130% 피해","fx":{"shape":"rain","tone":"gold","size":3,"count":4,"detail":"pages","shake":true}}]},
+  {"name":"거인의 심장 도르가","art":"tower-60","floor":60,"trial":"단단한 적 하나","skills":[
+    {"name":"고동치는 바위","effect":"8초 동안 자신에게 보호막 20%, 보호막이 남아 있으면 무력화 수치 회복","fx":{"shape":"shield","tone":"blood","size":3,"count":2,"detail":"shards"}},
+    {"name":"박동 충격","effect":"팀 전체에 90% 피해를 두 박자로 나눠 줌","fx":{"shape":"wave","tone":"blood","size":3,"count":3,"detail":"none","shake":true}}]},
+  {"name":"모래시계 파수꾼","art":"tower-70","floor":70,"trial":"제한 시간 30초","skills":[
+    {"name":"흘러내리는 모래","effect":"팀 전체에 55% 피해와 행동 간격 +10%","fx":{"shape":"rain","tone":"gold","size":3,"count":8,"detail":"none"}},
+    {"name":"시간 뒤집기","effect":"체력 10% 회복, 뒷줄 하나에 200% 피해","fx":{"shape":"vortex","tone":"gold","size":3,"count":1,"detail":"runes","flash":true}}]},
+  {"name":"이름 없는 묘지기","art":"tower-80","floor":80,"trial":"쓰러진 적이 한 번 되살아남","skills":[
+    {"name":"무덤 두드리기","effect":"쓰러진 부하 하나를 체력 30%로 일으킴","fx":{"shape":"summon","tone":"dark","size":3,"count":1,"detail":"bones"}},
+    {"name":"삽날 긁기","effect":"하나에 190% 피해와 출혈 3초","fx":{"shape":"slash","tone":"steel","size":3,"count":1,"detail":"bones"}}]},
+  {"name":"별무덤 수문장","art":"tower-90","floor":90,"trial":"앞의 시련 두 개","skills":[
+    {"name":"겹친 시련","effect":"아군 둘에게 회복 감소와 행동 간격 +15% 5초","fx":{"shape":"mark","tone":"gold","size":3,"count":2,"detail":"stars","flash":true}},
+    {"name":"유성 잔해","effect":"팀 전체에 100% 피해, 별조각이 튄 자리에 화상 3초","fx":{"shape":"burst","tone":"dark","size":3,"count":6,"detail":"stars","shake":true}}]},
+  {"name":"첫 원정대장의 잔상","art":"tower-100","floor":100,"trial":"층마다 고유한 시련","skills":[
+    {"name":"옛 검술","effect":"하나에 270% 피해","fx":{"shape":"slash","tone":"light","size":4,"count":3,"detail":"stars","shake":true,"flash":true}},
+    {"name":"지워진 별자리","effect":"팀 전체에 110% 피해","fx":{"shape":"beam","tone":"gold","size":4,"count":5,"detail":"runes","shake":true,"flash":true}}]}
+ ],
+ "written": [
+  {"land":"소금별 해안",
+   "mid":{"name":"소금게 군주 두르간","art":"salt-coast-mid","skills":[
+  {"name":"짠물 갑각","effect":"자신에게 보호막 16%, 때린 적 출혈 3초","fx":{"shape":"shield","tone":"water","size":3,"count":3,"detail":"shards"}},
+  {"name":"소금 집게","effect":"하나에 200% 피해와 회복 감소 4초","fx":{"shape":"thrust","tone":"light","size":3,"count":2,"detail":"shards"}}]},
+   "boss":{"name":"조수를 삼킨 자 넬리아","art":"salt-coast-boss","skills":[
+  {"name":"밀려오는 만조","effect":"팀 전체에 90% 피해","fx":{"shape":"wave","tone":"water","size":3,"count":3,"detail":"bubbles","shake":true}},
+  {"name":"돌아온 가족들","effect":"익사한 그림자 둘을 10초 동안 불러냄","fx":{"shape":"summon","tone":"water","size":3,"count":2,"detail":"smoke"}},
+  {"name":"품었던 별의 썰물","effect":"물을 모두 끌어모은 뒤 팀 전체에 250% 피해. 무력화하면 취소","fx":{"shape":"vortex","tone":"water","size":4,"count":6,"detail":"stars","shake":true,"flash":true},"telegraph":true}]}},
+  {"land":"종 치는 초원",
+   "mid":{"name":"말 없는 기수 하란","art":"bell-steppe-mid","skills":[
+  {"name":"소리 없는 돌진","effect":"뒷줄 하나에 220% 피해","fx":{"shape":"thrust","tone":"wind","size":3,"count":3,"detail":"leaves","shake":true}},
+  {"name":"원 그리며 달리기","effect":"팀 전체에 70% 피해","fx":{"shape":"vortex","tone":"forest","size":3,"count":2,"detail":"feathers"}}]},
+   "boss":{"name":"종지기 거인 올그림","art":"bell-steppe-boss","skills":[
+  {"name":"세 번의 종소리","effect":"팀 전체에 35% 피해를 3번","fx":{"shape":"wave","tone":"gold","size":3,"count":3,"detail":"notes","shake":true}},
+  {"name":"이름 거두기","effect":"아군 하나의 고유 기술을 6초 동안 막음","fx":{"shape":"mark","tone":"light","size":3,"count":1,"detail":"notes"}},
+  {"name":"큰 종 떨어뜨리기","effect":"종을 머리 위로 올린 뒤 팀 전체에 270% 피해. 무력화하면 취소","fx":{"shape":"quake","tone":"gold","size":4,"count":4,"detail":"notes","shake":true,"flash":true},"telegraph":true}]}},
+  {"land":"유리 과수원",
+   "mid":{"name":"가지치기꾼 로벨","art":"glass-orchard-mid","skills":[
+  {"name":"전지가위","effect":"하나에 75% 피해를 2번","fx":{"shape":"slash","tone":"crystal","size":3,"count":2,"detail":"leaves"}},
+  {"name":"접붙이기","effect":"체력 10% 회복, 자신에게 보호막 10%","fx":{"shape":"heal","tone":"forest","size":3,"count":3,"detail":"shards"}}]},
+   "boss":{"name":"열매를 세는 부인 마르셀라","art":"glass-orchard-boss","skills":[
+  {"name":"슬픈 하루 열매","effect":"아군 하나를 2초 재움","fx":{"shape":"bind","tone":"light","size":3,"count":1,"detail":"bubbles"}},
+  {"name":"유리알 우박","effect":"무작위 아군에게 30% 피해를 7번","fx":{"shape":"rain","tone":"crystal","size":3,"count":7,"detail":"leaves"}},
+  {"name":"과수원 전부 거두기","effect":"장부를 덮은 뒤 팀 전체에 240% 피해. 무력화하면 취소","fx":{"shape":"swarm","tone":"crystal","size":4,"count":8,"detail":"shards","shake":true,"flash":true},"telegraph":true}]}},
+  {"land":"눈먼 등대",
+   "mid":{"name":"기름을 마시는 자 핀","art":"blind-lighthouse-mid","skills":[
+  {"name":"검은 기름 뿌리기","effect":"앞줄에 80% 피해와 행동 간격 +20% 4초","fx":{"shape":"breath","tone":"dark","size":3,"count":1,"detail":"bubbles"}},
+  {"name":"불 붙은 트림","effect":"팀 전체에 75% 피해와 화상 3초","fx":{"shape":"burst","tone":"flame","size":3,"count":2,"detail":"smoke","shake":true}}]},
+   "boss":{"name":"등대가 된 사내 오르벤","art":"blind-lighthouse-boss","skills":[
+  {"name":"돌아가는 불빛","effect":"팀 전체에 85% 피해","fx":{"shape":"beam","tone":"light","size":3,"count":1,"detail":"sparks"}},
+  {"name":"기다림의 벽","effect":"8초 동안 자신에게 보호막 20%","fx":{"shape":"shield","tone":"steel","size":3,"count":4,"detail":"runes"}},
+  {"name":"마지막 점등","effect":"등불에 온몸을 태워 넣은 뒤 팀 전체에 260% 피해. 무력화하면 취소","fx":{"shape":"burst","tone":"light","size":4,"count":8,"detail":"sparks","shake":true,"flash":true},"telegraph":true}]}},
+  {"land":"뿌리 아래 도시",
+   "mid":{"name":"흙을 굽는 이 사무엘라","art":"root-city-mid","skills":[
+  {"name":"갓 구운 벽돌","effect":"하나에 190% 피해와 1초 멈춤","fx":{"shape":"shot","tone":"flame","size":3,"count":3,"detail":"shards"}},
+  {"name":"가마 열기","effect":"팀 전체에 65% 피해","fx":{"shape":"aura","tone":"flame","size":3,"count":1,"detail":"smoke"}}]},
+   "boss":{"name":"이름을 묻은 왕","art":"root-city-boss","skills":[
+  {"name":"뿌리 왕좌","effect":"체력 12% 회복, 자신에게 보호막 12%","fx":{"shape":"aura","tone":"forest","size":3,"count":4,"detail":"runes"}},
+  {"name":"지워진 칙명","effect":"원정대장의 스킬 재사용을 처음부터 다시 셈","fx":{"shape":"mark","tone":"forest","size":3,"count":1,"detail":"runes"}},
+  {"name":"이름을 지우는 물결","effect":"맨손을 내저은 뒤 팀 전체에 280% 피해. 무력화하면 취소","fx":{"shape":"wave","tone":"light","size":4,"count":5,"detail":"runes","shake":true,"flash":true},"telegraph":true}]}},
+  {"land":"늦게 온 겨울",
+   "mid":{"name":"발자국을 지우는 여우 시이","art":"late-winter-mid","skills":[
+  {"name":"눈 속 숨기","effect":"3초 동안 몸을 감추고 다음 공격으로 하나에 250% 피해","fx":{"shape":"mark","tone":"ice","size":3,"count":1,"detail":"snow"}},
+  {"name":"흩날리는 꼬리","effect":"팀 전체에 60% 피해","fx":{"shape":"swarm","tone":"ice","size":3,"count":5,"detail":"snow"}}]},
+   "boss":{"name":"봄을 가둔 노인 에드룬","art":"late-winter-boss","skills":[
+  {"name":"유리구슬 감옥","effect":"아군 하나를 2초 가둠, 120% 피해","fx":{"shape":"bind","tone":"crystal","size":3,"count":2,"detail":"snow"}},
+  {"name":"때 이른 눈보라","effect":"팀 전체에 100% 피해","fx":{"shape":"rain","tone":"ice","size":3,"count":8,"detail":"snow","shake":true}},
+  {"name":"영영 겨울","effect":"구슬을 높이 든 뒤 팀 전체에 260% 피해. 무력화하면 취소","fx":{"shape":"vortex","tone":"ice","size":4,"count":7,"detail":"shards","shake":true,"flash":true},"telegraph":true}]}}
+ ]
+}

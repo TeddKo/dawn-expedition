@@ -1,0 +1,2 @@
+{"timestamp":1579518000,"method":"_x.ai/session/update","params":{"sessionId":"s","update":{"sessionUpdate":"turn_completed","prompt_id":"p1","stop_reason":"end_turn","usage":{"inputTokens":14,"outputTokens":4,"totalTokens":18,"cachedReadTokens":5,"modelUsage":{"grok-test":{"totalTokens":18}}}}}}
+{"timestamp":1579518000,"method":"_x.ai/session/update","params":{"sessionId":"s","update":{"sessionUpdate":"turn_completed","prompt_id":"p2","stop_reason":"rate_limit"}}}

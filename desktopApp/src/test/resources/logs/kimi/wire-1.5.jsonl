@@ -1,0 +1,4 @@
+{"type":"metadata","protocol_version":"1.5","created_at":1579518000000}
+{"type":"usage.record","agentId":"main","model":"kimi-test","usage":{"inputOther":3,"output":4,"inputCacheRead":5,"inputCacheCreation":6},"usageScope":"turn","time":1579518000001}
+{"type":"turn.ended","reason":"failed","error":{"code":"provider.rate_limit","name":"APIProviderRateLimitError"},"time":1579518000002}
+{"type":"turn.ended","agentId":"main","turnId":1,"reason":"failed","error":{"code":"provider.api_error","name":"APIProviderQuotaExhaustedError","message":"made up","retryable":false,"details":{"statusCode":429}},"time":1579518001000}

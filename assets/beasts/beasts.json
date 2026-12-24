@@ -1,0 +1,110 @@
+[
+ {"key":"ggulbi","name":"꿀비","land":"속삭이는 숲","element":"숲","role":"치유","grade":"일반","aptitudes":["재주","매력"],"motif":"꿀주머니를 단 벌","desc":"날갯짓 소리가 졸음처럼 낮다. 다친 동료에게 꿀 한 방울을 떨군다.","skills":[
+  {"name":"꿀물 방울","effect":"아군 하나 14% 회복, 3초 동안 초당 1% 더 회복","fx":{"shape":"heal","tone":"gold","size":2,"count":2,"detail":"bubbles"}}]},
+ {"key":"deoksae","name":"덕새","land":"속삭이는 숲","element":"숲","role":"공격","grade":"일반","aptitudes":["눈치","재주"],"motif":"덩굴 부리의 새","desc":"부리에 덩굴을 감고 다니다 먹잇감의 발목을 건다.","skills":[
+  {"name":"덩굴 쪼기","effect":"적 하나에 140% 피해","fx":{"shape":"shot","tone":"forest","size":2,"count":3,"detail":"leaves"}}]},
+ {"key":"isul","name":"이슬고동","land":"속삭이는 숲","element":"숲","role":"수호","grade":"일반","aptitudes":["인내","눈치"],"motif":"이끼 낀 고동","desc":"아침마다 껍데기에 이슬을 모은다. 건드리면 하루를 안에서 보낸다.","skills":[
+  {"name":"젖은 껍데기","effect":"자신에게 보호막 16%","fx":{"shape":"shield","tone":"water","size":2,"count":1,"detail":"bubbles"}}]},
+ {"key":"gaesi","name":"개암쥐","land":"속삭이는 숲","element":"숲","role":"공격","grade":"일반","aptitudes":["재주","눈치"],"motif":"개암 볼주머니의 쥐","desc":"볼주머니가 빌 때가 없다. 화나면 모아 둔 것을 모두 쏜다.","skills":[
+  {"name":"개암 난사","effect":"무작위 적에게 40% 피해를 4번","fx":{"shape":"rain","tone":"gold","size":2,"count":4,"detail":"leaves"}}]},
+ {"key":"mudug","name":"무덕이","land":"속삭이는 숲","element":"번개","role":"수호","grade":"일반","aptitudes":["힘","인내"],"motif":"정전기 털의 두더지","desc":"흙 속에서 털을 비벼 불티를 모은다. 손을 대면 따끔하다.","skills":[
+  {"name":"흙더미 솟구치기","effect":"적 앞줄에 70% 피해와 0.5초 멈춤","fx":{"shape":"quake","tone":"thunder","size":2,"count":2,"detail":"sparks"}}]},
+ {"key":"nabang","name":"달가루나방","land":"속삭이는 숲","element":"바람","role":"공격","grade":"일반","aptitudes":["매력","눈치"],"motif":"은빛 가루의 나방","desc":"달이 없는 밤에만 빛난다. 날개 가루를 뒤집어쓰면 길을 잃는다.","skills":[
+  {"name":"은가루 털기","effect":"적 모두에게 60% 피해","fx":{"shape":"swarm","tone":"wind","size":2,"count":4,"detail":"sparks"}}]},
+ {"key":"gasi","name":"가시덤불지기","land":"속삭이는 숲","element":"숲","role":"수호","grade":"정예","aptitudes":["힘","인내"],"motif":"걸어 다니는 가시덤불","desc":"숲길을 막아서는 덤불. 지나가려면 긁힐 각오를 해야 한다.","skills":[
+  {"name":"가시 울타리","effect":"앞줄에 보호막 12%, 때린 적에게 25% 피해","fx":{"shape":"shield","tone":"forest","size":3,"count":4,"detail":"leaves"}},
+  {"name":"덤불 엉키기","effect":"적 둘을 1.5초 묶고 각각 70% 피해","fx":{"shape":"bind","tone":"forest","size":3,"count":2,"detail":"leaves"}}]},
+ {"key":"buseot","name":"삿갓버섯영감","land":"속삭이는 숲","element":"불꽃","role":"치유","grade":"정예","aptitudes":["눈치","인내"],"motif":"붉은 삿갓의 버섯","desc":"삿갓 밑에서 늘 더운 김이 난다. 말이 느리고 화는 빠르다.","skills":[
+  {"name":"뜨거운 김 찜질","effect":"아군 둘을 12%씩 회복","fx":{"shape":"heal","tone":"flame","size":3,"count":2,"detail":"smoke"}},
+  {"name":"붉은 포자 뿜기","effect":"적 모두에게 70% 피해와 화상 3초","fx":{"shape":"breath","tone":"flame","size":3,"count":1,"detail":"embers","shake":true}}]},
+ {"key":"byeolttong","name":"별똥게","land":"수정 협곡","element":"수정","role":"수호","grade":"일반","aptitudes":["힘","인내"],"motif":"운석 껍데기의 게","desc":"하늘에서 떨어진 돌을 등에 지고 산다. 옆으로만 걷지만 빠르다.","skills":[
+  {"name":"집게 막기","effect":"자신에게 보호막 14%, 때린 적에게 20% 피해","fx":{"shape":"shield","tone":"steel","size":2,"count":2,"detail":"shards"}}]},
+ {"key":"yurich","name":"유리도마뱀","land":"수정 협곡","element":"수정","role":"공격","grade":"일반","aptitudes":["재주","눈치"],"motif":"속이 비치는 도마뱀","desc":"햇빛 아래에서는 그림자만 보인다. 꼬리를 끊고 달아난다.","skills":[
+  {"name":"꼬리 채찍","effect":"적 하나에 150% 피해","fx":{"shape":"slash","tone":"crystal","size":2,"count":1,"detail":"shards"}}]},
+ {"key":"jongdol","name":"종돌박쥐","land":"수정 협곡","element":"수정","role":"치유","grade":"일반","aptitudes":["눈치","매력"],"motif":"수정 귀의 박쥐","desc":"동굴에 거꾸로 매달려 맑은 소리를 낸다. 그 소리에 상처가 아문다.","skills":[
+  {"name":"맑은 울림","effect":"팀 6% 회복","fx":{"shape":"wave","tone":"light","size":2,"count":3,"detail":"notes"}}]},
+ {"key":"bansg","name":"반짝두더지","land":"수정 협곡","element":"수정","role":"공격","grade":"일반","aptitudes":["힘","눈치"],"motif":"보석 발톱의 두더지","desc":"빛나는 것만 보면 판다. 협곡의 구멍 절반은 이 녀석 것이다.","skills":[
+  {"name":"발밑 습격","effect":"적 뒷줄 하나에 180% 피해","fx":{"shape":"quake","tone":"crystal","size":2,"count":1,"detail":"shards"}}]},
+ {"key":"siseon","name":"시선개구리","land":"수정 협곡","element":"수정","role":"수호","grade":"일반","aptitudes":["인내","재주"],"motif":"외눈 수정의 개구리","desc":"눈 하나로 오래 노려본다. 눈이 마주치면 발이 굳는다.","skills":[
+  {"name":"굳는 눈빛","effect":"적 하나를 1.5초 멈춤, 무력화 20","fx":{"shape":"mark","tone":"crystal","size":2,"count":1,"detail":"sparks"}}]},
+ {"key":"moraej","name":"모래지네","land":"수정 협곡","element":"불꽃","role":"공격","grade":"일반","aptitudes":["힘","재주"],"motif":"달궈진 모래의 지네","desc":"낮에 덥힌 몸으로 밤을 난다. 밟으면 다리마다 뜨겁다.","skills":[
+  {"name":"달군 다리","effect":"적 앞줄에 90% 피해와 화상 3초","fx":{"shape":"swarm","tone":"flame","size":2,"count":6,"detail":"embers"}}]},
+ {"key":"gyeoul","name":"거울까치","land":"수정 협곡","element":"바람","role":"공격","grade":"정예","aptitudes":["재주","매력"],"motif":"은깃 까치","desc":"반짝이는 조각을 둥지에 모은다. 남의 재주도 잘 훔친다.","skills":[
+  {"name":"조각 흩뿌리기","effect":"무작위 적에게 45% 피해를 5번","fx":{"shape":"shot","tone":"wind","size":3,"count":5,"detail":"shards"}},
+  {"name":"재주 훔치기","effect":"적 하나에 170% 피해, 그 적의 이로운 효과 하나 제거","fx":{"shape":"slash","tone":"wind","size":3,"count":2,"detail":"feathers"}}]},
+ {"key":"ungyeo","name":"운모거북","land":"수정 협곡","element":"번개","role":"치유","grade":"정예","aptitudes":["인내","눈치"],"motif":"겹겹 운모 등의 거북","desc":"등껍질을 두드리면 전류가 흐른다. 백 년에 한 겹씩 두꺼워진다.","skills":[
+  {"name":"운모 비늘 나눔","effect":"팀 전체에 보호막 9%","fx":{"shape":"aura","tone":"crystal","size":3,"count":4,"detail":"shards"}},
+  {"name":"찌릿한 온찜질","effect":"아군 하나 22% 회복과 해로운 효과 하나 제거","fx":{"shape":"heal","tone":"thunder","size":3,"count":1,"detail":"sparks"}}]},
+ {"key":"jaeto","name":"재토끼","land":"잿빛 화산","element":"불꽃","role":"공격","grade":"일반","aptitudes":["재주","눈치"],"motif":"귀 끝이 타는 토끼","desc":"재 속에 숨었다가 튀어나온다. 귀 끝의 불씨는 꺼지는 법이 없다.","skills":[
+  {"name":"불씨 뒷발차기","effect":"적 하나에 160% 피해","fx":{"shape":"burst","tone":"flame","size":2,"count":2,"detail":"embers"}}]},
+ {"key":"sutdog","name":"숯강아지","land":"잿빛 화산","element":"불꽃","role":"수호","grade":"일반","aptitudes":["힘","매력"],"motif":"숯덩이 몸의 강아지","desc":"꼬리를 치면 재가 날린다. 안으면 옷이 검어진다.","skills":[
+  {"name":"재 털기","effect":"자신에게 보호막 12%, 적 앞줄 공격 -10%","fx":{"shape":"breath","tone":"dark","size":2,"count":1,"detail":"smoke"}}]},
+ {"key":"yonga","name":"용암지렁이","land":"잿빛 화산","element":"불꽃","role":"공격","grade":"일반","aptitudes":["힘","인내"],"motif":"돌을 녹이는 지렁이","desc":"바위를 먹고 길을 낸다. 지나간 굴은 하루 동안 붉다.","skills":[
+  {"name":"녹은 길","effect":"적 앞줄에 85% 피해와 화상 4초","fx":{"shape":"wave","tone":"flame","size":2,"count":2,"detail":"embers"}}]},
+ {"key":"gaemi","name":"불개미떼","land":"잿빛 화산","element":"불꽃","role":"공격","grade":"일반","aptitudes":["힘","재주"],"motif":"붉게 달은 개미 무리","desc":"혼자서는 작지만 늘 혼자가 아니다.","skills":[
+  {"name":"줄지어 물기","effect":"무작위 적에게 30% 피해를 6번","fx":{"shape":"swarm","tone":"blood","size":2,"count":7,"detail":"sparks"}}]},
+ {"key":"yeonmu","name":"연무올빼미","land":"잿빛 화산","element":"바람","role":"치유","grade":"일반","aptitudes":["눈치","매력"],"motif":"연기 깃의 올빼미","desc":"연기 속에서도 눈이 밝다. 따뜻한 날개로 동료를 덮는다.","skills":[
+  {"name":"따뜻한 날개","effect":"체력이 가장 낮은 아군 17% 회복","fx":{"shape":"heal","tone":"flame","size":2,"count":2,"detail":"feathers"}}]},
+ {"key":"heukyo","name":"흑요염소","land":"잿빛 화산","element":"수정","role":"수호","grade":"일반","aptitudes":["힘","인내"],"motif":"검은 유리 뿔의 염소","desc":"비탈에서 잠을 잔다. 뿔에 부딪치면 살이 베인다.","skills":[
+  {"name":"검은 뿔 받기","effect":"130% 피해와 무력화 30","fx":{"shape":"thrust","tone":"crystal","size":2,"count":1,"detail":"shards"}}]},
+ {"key":"jonggi","name":"풀무두꺼비","land":"잿빛 화산","element":"바람","role":"치유","grade":"정예","aptitudes":["인내","재주"],"motif":"목주머니가 큰 두꺼비","desc":"목주머니로 바람을 불어 불을 키우기도 식히기도 한다.","skills":[
+  {"name":"식히는 입바람","effect":"팀 8% 회복, 팀의 화상 제거","fx":{"shape":"breath","tone":"wind","size":3,"count":1,"detail":"bubbles"}},
+  {"name":"되살리는 풀무질","effect":"아군 하나 24% 회복","fx":{"shape":"aura","tone":"wind","size":3,"count":2,"detail":"smoke"}}]},
+ {"key":"bulgap","name":"화로갑옷","land":"잿빛 화산","element":"불꽃","role":"수호","grade":"정예","aptitudes":["힘","인내"],"motif":"불을 품은 빈 갑옷","desc":"주인 잃은 갑옷에 불씨가 들어앉았다. 아직도 자리를 지킨다.","skills":[
+  {"name":"달아오른 갑옷","effect":"5초 동안 자신에게 보호막 18%, 때린 적에게 화상 3초","fx":{"shape":"shield","tone":"flame","size":3,"count":2,"detail":"embers"}},
+  {"name":"화로 내려치기","effect":"적 앞줄에 110% 피해","fx":{"shape":"quake","tone":"flame","size":3,"count":1,"detail":"embers","shake":true}}]},
+ {"key":"jeonji","name":"전지해마","land":"가라앉은 왕도","element":"번개","role":"치유","grade":"일반","aptitudes":["재주","매력"],"motif":"꼬리에 불이 도는 해마","desc":"물속에서 작은 빛을 낸다. 여럿이 모이면 길 안내가 된다.","skills":[
+  {"name":"반짝 충전","effect":"아군 하나 13% 회복과 신성력 15","fx":{"shape":"heal","tone":"thunder","size":2,"count":2,"detail":"sparks"}}]},
+ {"key":"gamgu","name":"감전조개","land":"가라앉은 왕도","element":"번개","role":"수호","grade":"일반","aptitudes":["인내","눈치"],"motif":"전기를 무는 조개","desc":"입을 다물면 지렛대로도 못 연다. 진주 대신 불티를 품는다.","skills":[
+  {"name":"다문 껍데기","effect":"자신에게 보호막 15%, 때린 적 0.5초 멈춤","fx":{"shape":"shield","tone":"thunder","size":2,"count":1,"detail":"sparks"}}]},
+ {"key":"nokpae","name":"녹슨패물게","land":"가라앉은 왕도","element":"번개","role":"공격","grade":"일반","aptitudes":["눈치","힘"],"motif":"왕관 조각을 인 게","desc":"가라앉은 보석을 등에 붙이고 다닌다. 뺏으려 하면 사납다.","skills":[
+  {"name":"패물 던지기","effect":"적 하나에 135% 피해와 무력화 15","fx":{"shape":"shot","tone":"gold","size":2,"count":2,"detail":"sparks"}}]},
+ {"key":"mulbam","name":"물밤송이","land":"가라앉은 왕도","element":"수정","role":"공격","grade":"일반","aptitudes":["재주","인내"],"motif":"가시에 불티 튀는 성게","desc":"바닥에 굴러다닌다. 맨발로 밟으면 머리카락이 선다.","skills":[
+  {"name":"가시 방전","effect":"적 모두에게 65% 피해","fx":{"shape":"burst","tone":"thunder","size":2,"count":6,"detail":"sparks"}}]},
+ {"key":"deung","name":"등불아귀","land":"가라앉은 왕도","element":"번개","role":"공격","grade":"일반","aptitudes":["매력","눈치"],"motif":"머리에 등을 단 아귀","desc":"어두운 골목에서 등불인 척 기다린다.","skills":[
+  {"name":"거짓 등불","effect":"적 하나에 220% 피해","fx":{"shape":"mark","tone":"gold","size":2,"count":1,"detail":"bubbles"}}]},
+ {"key":"haepa","name":"베일해파리","land":"가라앉은 왕도","element":"수정","role":"치유","grade":"일반","aptitudes":["매력","인내"],"motif":"면사포 같은 갓의 해파리","desc":"물에 잠긴 예식장을 떠다닌다. 스치면 마음이 가라앉는다.","skills":[
+  {"name":"면사포 감싸기","effect":"팀 5% 회복, 해로운 효과 하나 제거","fx":{"shape":"aura","tone":"crystal","size":2,"count":1,"detail":"bubbles"}}]},
+ {"key":"galmu","name":"갈고리장어","land":"가라앉은 왕도","element":"숲","role":"공격","grade":"정예","aptitudes":["힘","재주"],"motif":"수초를 두른 큰 장어","desc":"무너진 수로의 주인. 한번 감으면 놓지 않는다.","skills":[
+  {"name":"수초 감아 조이기","effect":"적 하나를 1.5초 묶고 160% 피해","fx":{"shape":"bind","tone":"forest","size":3,"count":2,"detail":"bubbles"}},
+  {"name":"꼬리 후려치기","effect":"적 앞줄에 100% 피해","fx":{"shape":"slash","tone":"water","size":3,"count":1,"detail":"bubbles","shake":true}}]},
+ {"key":"hogi","name":"잠긴호위병","land":"가라앉은 왕도","element":"번개","role":"수호","grade":"정예","aptitudes":["힘","눈치"],"motif":"물때 낀 창병의 허물","desc":"빈 투구 속에서 물방울 소리가 난다. 아직도 문을 지킨다.","skills":[
+  {"name":"왕문 봉쇄","effect":"5초 동안 팀 피해 -20%","fx":{"shape":"shield","tone":"water","size":3,"count":3,"detail":"runes"}},
+  {"name":"녹슨 창 찌르기","effect":"적 하나에 200% 피해와 무력화 25","fx":{"shape":"thrust","tone":"thunder","size":3,"count":1,"detail":"sparks","shake":true}}]},
+ {"key":"nungi","name":"눈토우","land":"서리 성채","element":"수정","role":"수호","grade":"일반","aptitudes":["힘","매력"],"motif":"눈으로 빚은 인형","desc":"아이가 만들다 만 눈사람. 팔 하나가 늘 짝짝이다.","skills":[
+  {"name":"눈 쌓기","effect":"자신에게 보호막 17%","fx":{"shape":"shield","tone":"ice","size":2,"count":2,"detail":"snow"}}]},
+ {"key":"seori","name":"서리담비","land":"서리 성채","element":"바람","role":"공격","grade":"일반","aptitudes":["재주","눈치"],"motif":"흰 꼬리의 담비","desc":"발자국을 남기지 않는다. 지나가면 발목이 시리다.","skills":[
+  {"name":"시린 발톱","effect":"적 하나에 155% 피해","fx":{"shape":"slash","tone":"ice","size":2,"count":3,"detail":"snow"}}]},
+ {"key":"goding","name":"고드름박새","land":"서리 성채","element":"바람","role":"공격","grade":"일반","aptitudes":["눈치","재주"],"motif":"고드름 볏의 작은 새","desc":"처마 밑에 매달려 겨울을 난다. 재채기하면 고드름이 떨어진다.","skills":[
+  {"name":"고드름 떨구기","effect":"무작위 적에게 50% 피해를 3번","fx":{"shape":"rain","tone":"ice","size":2,"count":3,"detail":"shards"}}]},
+ {"key":"hinsum","name":"흰입김사슴","land":"서리 성채","element":"바람","role":"치유","grade":"일반","aptitudes":["매력","인내"],"motif":"입김이 긴 사슴","desc":"숨결이 닿은 곳은 잠시 따뜻하다.","skills":[
+  {"name":"포근한 입김","effect":"아군 하나 16% 회복","fx":{"shape":"breath","tone":"light","size":2,"count":1,"detail":"snow"}}]},
+ {"key":"ulbo","name":"바람곡비","land":"서리 성채","element":"바람","role":"공격","grade":"일반","aptitudes":["눈치","매력"],"motif":"우는 소리를 내는 정령","desc":"성채의 틈마다 울음이 샌다. 따라 울면 안 된다.","skills":[
+  {"name":"곡소리 메아리","effect":"적 모두에게 60% 피해와 행동 0.5초 늦춤","fx":{"shape":"wave","tone":"wind","size":2,"count":3,"detail":"snow"}}]},
+ {"key":"eolbam","name":"얼음밤송이","land":"서리 성채","element":"수정","role":"수호","grade":"일반","aptitudes":["인내","힘"],"motif":"서리 가시의 고슴도치","desc":"몸을 말면 쇠구슬처럼 단단하다. 봄이 와도 녹지 않는다.","skills":[
+  {"name":"서리 가시 말기","effect":"자신에게 보호막 12%, 때린 적 행동 간격 +15%","fx":{"shape":"aura","tone":"ice","size":2,"count":4,"detail":"shards"}}]},
+ {"key":"jongji","name":"언종지기","land":"서리 성채","element":"번개","role":"치유","grade":"정예","aptitudes":["인내","눈치"],"motif":"얼어붙은 종을 인 짐승","desc":"하루 한 번 종을 울려 시간을 알린다. 아무도 듣지 않아도.","skills":[
+  {"name":"새벽 종울림","effect":"팀 9% 회복","fx":{"shape":"wave","tone":"gold","size":3,"count":3,"detail":"notes"}},
+  {"name":"정전기 담요","effect":"아군 둘에게 보호막 10%","fx":{"shape":"shield","tone":"light","size":3,"count":2,"detail":"sparks"}}]},
+ {"key":"seolbeom","name":"눈표범갈기","land":"서리 성채","element":"바람","role":"공격","grade":"정예","aptitudes":["힘","재주"],"motif":"눈보라 갈기의 표범","desc":"눈보라 속에서는 눈 두 개만 보인다.","skills":[
+  {"name":"눈보라 도약","effect":"적 뒷줄에 190% 피해","fx":{"shape":"thrust","tone":"ice","size":3,"count":1,"detail":"snow","shake":true}},
+  {"name":"휘몰아치는 갈기","effect":"적 모두에게 80% 피해와 무력화 10","fx":{"shape":"vortex","tone":"ice","size":3,"count":3,"detail":"snow"}}]},
+ {"key":"geurim","name":"그림자쥐","land":"밤의 성","element":"바람","role":"공격","grade":"일반","aptitudes":["눈치","재주"],"motif":"발밑에 붙는 쥐","desc":"남의 그림자를 타고 다닌다. 등불을 들면 달아난다.","skills":[
+  {"name":"그림자 갉기","effect":"적 하나에 145% 피해, 대상 공격 -8%","fx":{"shape":"slash","tone":"dark","size":2,"count":3,"detail":"smoke"}}]},
+ {"key":"chotdae","name":"촛대거미","land":"밤의 성","element":"불꽃","role":"수호","grade":"일반","aptitudes":["재주","인내"],"motif":"촛농 다리의 거미","desc":"빈 복도에 촛농 실을 친다. 밟으면 굳는다.","skills":[
+  {"name":"촛농 그물","effect":"적 앞줄을 1초 묶음","fx":{"shape":"bind","tone":"flame","size":2,"count":2,"detail":"embers"}}]},
+ {"key":"chaek","name":"낱장박쥐","land":"밤의 성","element":"숲","role":"치유","grade":"일반","aptitudes":["눈치","매력"],"motif":"낡은 책장 날개의 박쥐","desc":"버려진 서재에서 난다. 날갯짓할 때 종이 냄새가 난다.","skills":[
+  {"name":"읽어 주는 밤","effect":"팀 5% 회복과 신성력 10","fx":{"shape":"aura","tone":"dark","size":2,"count":3,"detail":"pages"}}]},
+ {"key":"byeoljo","name":"별부스러기벌레","land":"밤의 성","element":"수정","role":"공격","grade":"일반","aptitudes":["매력","재주"],"motif":"별가루를 먹는 벌레","desc":"떨어진 별 부스러기를 주워 먹는다. 배가 은은히 빛난다.","skills":[
+  {"name":"별가루 토하기","effect":"적 모두에게 65% 피해와 무력화 10","fx":{"shape":"breath","tone":"crystal","size":2,"count":1,"detail":"stars"}}]},
+ {"key":"yeolsoe","name":"열쇠까마귀","land":"밤의 성","element":"번개","role":"공격","grade":"일반","aptitudes":["눈치","힘"],"motif":"열쇠 꾸러미를 문 까마귀","desc":"문이란 문은 다 안다. 아무 문도 열어 주지 않는다.","skills":[
+  {"name":"쇳소리 급습","effect":"적 하나에 200% 피해","fx":{"shape":"bolt","tone":"thunder","size":2,"count":1,"detail":"feathers"}}]},
+ {"key":"ogam","name":"옛갑주그늘","land":"밤의 성","element":"수정","role":"수호","grade":"일반","aptitudes":["힘","인내"],"motif":"갑옷 모양의 그늘","desc":"벽에 걸린 갑옷의 그림자만 걸어 나왔다.","skills":[
+  {"name":"빈 방패 들기","effect":"앞줄에 보호막 10%","fx":{"shape":"shield","tone":"dark","size":2,"count":1,"detail":"smoke"}}]},
+ {"key":"byeokgae","name":"벽난로사냥개","land":"밤의 성","element":"불꽃","role":"수호","grade":"정예","aptitudes":["힘","눈치"],"motif":"재 눈의 큰 개","desc":"주인 없는 성에서 아직도 문 앞을 지킨다.","skills":[
+  {"name":"문지기 짖음","effect":"4초 동안 적을 도발하고 받는 피해 -25%","fx":{"shape":"wave","tone":"flame","size":3,"count":1,"detail":"smoke"}},
+  {"name":"물어 끌기","effect":"적 뒷줄 하나에 190% 피해와 0.5초 멈춤","fx":{"shape":"thrust","tone":"dark","size":3,"count":2,"detail":"embers"}}]},
+ {"key":"dalbit","name":"달빛시녀","land":"밤의 성","element":"바람","role":"치유","grade":"정예","aptitudes":["매력","눈치"],"motif":"은쟁반을 든 유령 시녀","desc":"끝나지 않는 연회를 시중든다. 빈 잔을 보면 못 참는다.","skills":[
+  {"name":"은잔 권하기","effect":"팀 8% 회복과 보호막 8%","fx":{"shape":"heal","tone":"light","size":3,"count":3,"detail":"sparks"}},
+  {"name":"쟁반 뒤엎기","effect":"무작위 적에게 40% 피해를 5번","fx":{"shape":"rain","tone":"dark","size":3,"count":5,"detail":"coins"}}]}
+]

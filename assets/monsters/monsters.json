@@ -1,0 +1,162 @@
+[
+  {"no":1,"key":"moru","names":["모루","이끼등거수","태고의 숲산"],"element":"숲","role":"수호","rarity":"일반","motif":"이끼를 인 바위 짐승","desc":"비 온 뒤에는 등의 이끼가 두 배로 부푼다. 다 자라면 등에 숲 한 자락이 선다.","skills":[
+   {"name":"이끼 장막","effect":"앞줄에 보호막 12%","power":1.0,"fx":{"shape":"shield","tone":"forest","size":2,"count":1,"detail":"leaves"}},
+   {"name":"두터운 이끼 장막","effect":"앞줄에 보호막 13%, 보호막이 남아 있으면 1초마다 0.5% 회복","power":1.15,"fx":{"shape":"shield","tone":"forest","size":3,"count":2,"detail":"leaves"}},
+   {"name":"태고의 숲 지붕","effect":"팀 전체에 보호막 13%, 앞줄은 4초 동안 받는 피해 -6%","power":1.3,"fx":{"shape":"aura","tone":"forest","size":3,"count":3,"detail":"leaves","flash":true}}]},
+  {"no":2,"key":"solbi","names":["솔비","가시솔룡","천년 솔갑룡"],"element":"숲","role":"공격","rarity":"희귀","motif":"솔방울 비늘의 지룡","desc":"비늘 한 장이 한 해다. 늙은 용의 등에서는 송진 냄새가 난다.","skills":[
+   {"name":"솔가시 돌진","effect":"적 앞줄에 120% 피해와 출혈 4초","power":1.0,"fx":{"shape":"thrust","tone":"forest","size":2,"count":2,"detail":"shards"}},
+   {"name":"가시 돋친 돌진","effect":"적 앞줄에 135% 피해와 출혈 4초, 첫 대상은 0.5초 멈춤","power":1.15,"fx":{"shape":"thrust","tone":"forest","size":3,"count":3,"detail":"shards"}},
+   {"name":"천년 솔방울 비","effect":"적 앞줄에 140% 피해를 주고 솔방울이 쏟아져 출혈 6초","power":1.3,"fx":{"shape":"rain","tone":"forest","size":3,"count":7,"detail":"shards","shake":true}}]},
+  {"no":3,"key":"tori","names":["토리","떡갈창병","고목의 숲기사"],"element":"숲","role":"수호","rarity":"일반","motif":"도토리 투구를 쓴 숲의 병사","desc":"투구를 벗기면 하루 종일 말이 없다. 창을 들면 맨 앞에서 물러서지 않는다.","skills":[
+   {"name":"떡갈 방벽","effect":"4초 동안 뒷줄 대신 맞고 자신에게 보호막 10%","power":1.0,"fx":{"shape":"shield","tone":"forest","size":2,"count":1,"detail":"shards"}},
+   {"name":"껍질 두른 방벽","effect":"4초 동안 뒷줄 대신 맞고 자신에게 보호막 12%, 때린 적에게 40% 피해","power":1.15,"fx":{"shape":"shield","tone":"forest","size":3,"count":2,"detail":"shards"}},
+   {"name":"고목의 성문","effect":"5초 동안 팀 대신 맞고 자신에게 보호막 13%, 끝날 때 적 앞줄을 0.5초 멈춤","power":1.3,"fx":{"shape":"quake","tone":"forest","size":3,"count":3,"detail":"leaves","shake":true}}]},
+  {"no":4,"key":"paru","names":["파루","잎깃매","녹음의 하늘군주"],"element":"숲","role":"공격","rarity":"일반","motif":"잎으로 된 깃의 새","desc":"깃털이 떨어진 자리에 새잎이 난다. 겨울에도 푸른 깃을 잃지 않는다.","skills":[
+   {"name":"잎날 급강하","effect":"적 하나에 210% 피해","power":1.0,"fx":{"shape":"slash","tone":"forest","size":2,"count":2,"detail":"leaves"}},
+   {"name":"잎깃 쌍날","effect":"적 하나에 240% 피해, 처치하면 신성력 25 회복","power":1.15,"fx":{"shape":"slash","tone":"forest","size":3,"count":3,"detail":"leaves"}},
+   {"name":"녹음의 낙하창","effect":"적 하나에 270% 피해, 떨어진 자리의 옆 적에게 60% 피해","power":1.3,"fx":{"shape":"thrust","tone":"forest","size":3,"count":1,"detail":"feathers","shake":true}}]},
+  {"no":5,"key":"dubi","names":["두비","독갓두꺼비","균림의 대현자"],"element":"숲","role":"치유","rarity":"희귀","motif":"버섯 관을 쓴 두꺼비","desc":"갓에서 떨어지는 포자는 상처를 덮고, 적에게는 쓴 맛을 남긴다.","skills":[
+   {"name":"포자 안개","effect":"팀 9% 회복, 적 모두에게 회복 감소 4초","power":1.0,"fx":{"shape":"breath","tone":"forest","size":2,"count":1,"detail":"bubbles"}},
+   {"name":"짙은 포자 숨","effect":"팀 10% 회복, 적 모두에게 회복 감소 5초, 팀의 해로운 효과 하나 제거","power":1.15,"fx":{"shape":"breath","tone":"forest","size":3,"count":2,"detail":"bubbles"}},
+   {"name":"균림의 포자 고리","effect":"팀 12% 회복, 적 모두에게 회복 감소 5초와 초당 8% 피해 4초","power":1.3,"fx":{"shape":"vortex","tone":"forest","size":3,"count":3,"detail":"bubbles"}}]},
+  {"no":6,"key":"neri","names":["네리","덩굴거미","만근의 여왕"],"element":"숲","role":"수호","rarity":"희귀","motif":"뿌리 다리의 거미","desc":"여덟 뿌리를 땅에 박으면 폭풍에도 밀리지 않는다. 머리의 꽃은 밤에만 핀다.","skills":[
+   {"name":"뿌리 옭아매기","effect":"적 하나를 1.5초 묶고 무력화 30","power":1.0,"fx":{"shape":"bind","tone":"forest","size":2,"count":1,"detail":"leaves"}},
+   {"name":"질긴 뿌리 올가미","effect":"적 하나를 1.7초 묶고 무력화 33, 묶인 적은 받는 피해 +5%","power":1.15,"fx":{"shape":"bind","tone":"forest","size":3,"count":2,"detail":"leaves"}},
+   {"name":"여왕의 뿌리 감옥","effect":"적 둘을 1.7초 묶고 무력화 39","power":1.3,"fx":{"shape":"swarm","tone":"forest","size":3,"count":4,"detail":"leaves"}}]},
+  {"no":7,"key":"gombi","names":["곰비","수풀곰","대수림의 파수웅"],"element":"숲","role":"치유","rarity":"일반","motif":"수풀을 두른 곰","desc":"숲에서 길 잃은 이를 업어다 준다. 품에서는 마른 풀 냄새가 난다.","skills":[
+   {"name":"숲의 품","effect":"체력이 가장 낮은 아군을 24% 회복","power":1.0,"fx":{"shape":"heal","tone":"forest","size":2,"count":1,"detail":"leaves"}},
+   {"name":"포근한 숲 품","effect":"체력이 가장 낮은 아군을 27% 회복하고 해로운 효과 하나 제거","power":1.15,"fx":{"shape":"heal","tone":"forest","size":3,"count":2,"detail":"leaves"}},
+   {"name":"파수웅의 겨울잠","effect":"체력이 가장 낮은 아군 둘을 16%씩 회복하고 3초 동안 받는 피해 -10%","power":1.3,"fx":{"shape":"aura","tone":"gold","size":3,"count":2,"detail":"leaves"}}]},
+  {"no":8,"key":"nuri","names":["누리","연못지기 거북","성호의 귀갑신"],"element":"숲","role":"수호","rarity":"전설","motif":"연못을 등에 인 거북","desc":"옛 원정대의 궁수 오르드가 키운 거북. 오르드가 숲에 뿌리내린 날부터 연못의 물을 지키며 돌아올 때를 기다린다.","skills":[
+   {"name":"맑은 못의 가호","effect":"팀의 해로운 효과 제거와 보호막 10%","power":1.0,"fx":{"shape":"shield","tone":"water","size":2,"count":1,"detail":"bubbles"}},
+   {"name":"깊은 연못의 가호","effect":"팀의 해로운 효과 제거와 보호막 11%, 2초 동안 새 해로운 효과를 막음","power":1.15,"fx":{"shape":"shield","tone":"water","size":3,"count":2,"detail":"bubbles"}},
+   {"name":"귀갑신의 못물","effect":"팀의 해로운 효과 제거, 보호막 13%, 4초 동안 초당 1% 회복","power":1.3,"fx":{"shape":"wave","tone":"water","size":3,"count":2,"detail":"bubbles","flash":true}}]},
+  {"no":9,"key":"rumi","names":["루미","결정 정령","새벽빛의 성정"],"element":"수정","role":"치유","rarity":"일반","motif":"빛을 품은 결정 정령","desc":"기쁠 때 몸속의 빛이 밝아진다. 다 자라면 조각난 결정들이 스스로 따라다닌다.","skills":[
+   {"name":"빛의 결정","effect":"아군 하나 20% 회복과 공격 +8%","power":1.0,"fx":{"shape":"heal","tone":"crystal","size":2,"count":1,"detail":"shards"}},
+   {"name":"쌍둥이 결정빛","effect":"아군 하나 22% 회복과 공격 +9%, 다음으로 낮은 아군 5% 회복","power":1.15,"fx":{"shape":"heal","tone":"crystal","size":3,"count":2,"detail":"shards"}},
+   {"name":"새벽 성정의 광륜","effect":"아군 둘을 14%씩 회복하고 공격 +10%","power":1.3,"fx":{"shape":"aura","tone":"light","size":3,"count":4,"detail":"stars","flash":true}}]},
+  {"no":10,"key":"sira","names":["시라","칼비늘어","빙정해의 폭군"],"element":"수정","role":"공격","rarity":"희귀","motif":"수정 비늘의 물고기","desc":"허공을 물처럼 헤엄친다. 지나간 자리에 가느다란 베인 자국이 남는다.","skills":[
+   {"name":"결정 파편","effect":"무작위 적에게 55% 피해 4번, 맞은 적은 출혈 3초","power":1.0,"fx":{"shape":"shot","tone":"crystal","size":2,"count":4,"detail":"shards"}},
+   {"name":"빙정 파편","effect":"무작위 적에게 60% 피해 4번, 맞은 적은 출혈 4초","power":1.15,"fx":{"shape":"shot","tone":"crystal","size":3,"count":5,"detail":"shards"}},
+   {"name":"폭군의 비늘 폭우","effect":"무작위 적에게 45% 피해 6번, 맞은 적은 출혈 4초","power":1.3,"fx":{"shape":"rain","tone":"ice","size":3,"count":6,"detail":"shards","shake":true}}]},
+  {"no":11,"key":"guru","names":["구루","보석마디","만색의 정관룡"],"element":"수정","role":"공격","rarity":"일반","motif":"보석 마디의 애벌레","desc":"먹은 돌의 빛깔대로 마디가 자란다. 왕관은 마지막 허물에서 돋는다.","skills":[
+   {"name":"보석 구르기","effect":"적 모두에게 80% 피해","power":1.0,"fx":{"shape":"quake","tone":"crystal","size":2,"count":2,"detail":"shards"}},
+   {"name":"보석 마디 구르기","effect":"적 모두에게 90% 피해, 앞줄 무력화 10","power":1.15,"fx":{"shape":"quake","tone":"crystal","size":3,"count":3,"detail":"shards"}},
+   {"name":"만색 왕관 폭발","effect":"적 모두에게 100% 피해, 맞은 적은 4초 동안 받는 피해 +5%","power":1.3,"fx":{"shape":"burst","tone":"crystal","size":3,"count":7,"detail":"shards","shake":true,"flash":true}}]},
+  {"no":12,"key":"hari","names":["하리","수정가시짐승","천검의 산맥왕"],"element":"수정","role":"수호","rarity":"일반","motif":"수정 가시를 세운 짐승","desc":"잠들 때도 가시를 눕히지 않는다. 등을 두드리면 종소리가 난다.","skills":[
+   {"name":"수정 갑주","effect":"자신에게 보호막 20%, 때린 적은 행동 간격 +20%","power":1.0,"fx":{"shape":"shield","tone":"crystal","size":2,"count":3,"detail":"shards"}},
+   {"name":"겹겹 수정 갑주","effect":"자신에게 보호막 20%, 때린 적은 행동 간격 +25%, 처음 받는 공격을 되돌림","power":1.15,"fx":{"shape":"shield","tone":"crystal","size":3,"count":4,"detail":"shards"}},
+   {"name":"산맥왕의 가시 능선","effect":"자신에게 보호막 20%, 앞줄에 10%, 때린 적에게 40% 피해","power":1.3,"fx":{"shape":"thrust","tone":"crystal","size":3,"count":5,"detail":"shards","shake":true}}]},
+  {"no":13,"key":"oro","names":["오로","수정눈 올빼미","만리안의 현자"],"element":"수정","role":"치유","rarity":"희귀","motif":"수정 눈의 올빼미","desc":"어둠 속에서도 작은 상처를 놓치지 않는다. 밤새 눈을 깜박이지 않는다.","skills":[
+   {"name":"꿰뚫는 눈","effect":"아군 하나 15% 회복과 치명타 +15%","power":1.0,"fx":{"shape":"mark","tone":"crystal","size":2,"count":1,"detail":"stars"}},
+   {"name":"밤눈 감별","effect":"아군 하나 17% 회복과 치명타 +17%, 적 하나의 약점을 드러내 받는 피해 +5%","power":1.15,"fx":{"shape":"mark","tone":"crystal","size":3,"count":2,"detail":"stars"}},
+   {"name":"만리안의 응시","effect":"팀 8% 회복, 4초 동안 팀 치명타 +15%","power":1.3,"fx":{"shape":"beam","tone":"crystal","size":3,"count":1,"detail":"runes","flash":true}}]},
+  {"no":14,"key":"sera","names":["세라","유리날개","만화경의 여제"],"element":"수정","role":"공격","rarity":"희귀","motif":"수정 날개의 나비","desc":"날개에 비친 모습은 늘 한 박자 늦게 움직인다.","skills":[
+   {"name":"만화경 날갯짓","effect":"적 모두에게 70% 피해와 행동 1초 늦춤, 무력화 15","power":1.0,"fx":{"shape":"swarm","tone":"crystal","size":2,"count":5,"detail":"shards"}},
+   {"name":"겹눈 날갯짓","effect":"적 모두에게 78% 피해와 행동 1.1초 늦춤, 무력화 17","power":1.15,"fx":{"shape":"swarm","tone":"crystal","size":3,"count":6,"detail":"shards"}},
+   {"name":"만화경의 소용돌이","effect":"적 모두에게 85% 피해, 1.3초 늦춤, 무력화 20","power":1.3,"fx":{"shape":"vortex","tone":"crystal","size":3,"count":3,"detail":"stars"}}]},
+  {"no":15,"key":"biol","names":["비올","홍채뿔 사슴","일곱 빛의 성록"],"element":"수정","role":"공격","rarity":"전설","motif":"프리즘 뿔의 사슴","desc":"옛 원정대의 마법사 베리엘라가 거울 속에서 데려온 사슴. 주인의 얼굴을 비추지 않으려고 고개를 돌린다.","skills":[
+   {"name":"일곱 빛 뿔","effect":"적 하나에 280% 피해","power":1.0,"fx":{"shape":"beam","tone":"crystal","size":2,"count":1,"detail":"shards"}},
+   {"name":"갈라지는 빛뿔","effect":"적 하나에 310% 피해, 옆 적에게 40% 피해","power":1.15,"fx":{"shape":"beam","tone":"crystal","size":3,"count":2,"detail":"shards"}},
+   {"name":"일곱 갈래 성광","effect":"일곱 빛줄기로 무작위 적에게 52% 피해 7번","power":1.3,"fx":{"shape":"rain","tone":"light","size":3,"count":7,"detail":"stars","shake":true,"flash":true}}]},
+  {"no":16,"key":"moa","names":["모아","수정갓 해파리","심해성궁의 여주인"],"element":"수정","role":"치유","rarity":"일반","motif":"수정 갓의 해파리","desc":"갓 아래로 별빛을 모아 둔다. 여럿이 모이면 밤바다에 성이 선 것 같다.","skills":[
+   {"name":"수정 덮개","effect":"아군 하나에 보호막 18%","power":1.0,"fx":{"shape":"shield","tone":"crystal","size":2,"count":1,"detail":"bubbles"}},
+   {"name":"별빛 덮개","effect":"아군 하나에 보호막 20%, 깨지면 4% 회복","power":1.15,"fx":{"shape":"shield","tone":"crystal","size":3,"count":2,"detail":"bubbles"}},
+   {"name":"해파리 성궁","effect":"아군 둘에게 보호막 12%씩, 깨질 때 적 하나에 80% 피해","power":1.3,"fx":{"shape":"summon","tone":"water","size":3,"count":3,"detail":"bubbles"}}]},
+  {"no":17,"key":"rami","names":["라미","뇌각 산양","천둥산의 뿔군주"],"element":"번개","role":"수호","rarity":"일반","motif":"번개 뿔의 산양","desc":"뿔을 부딪치면 마른하늘에 천둥이 친다. 절벽에서도 발을 헛디디지 않는다.","skills":[
+   {"name":"천둥 박치기","effect":"140% 피해와 무력화 45","power":1.0,"fx":{"shape":"thrust","tone":"thunder","size":2,"count":1,"detail":"sparks"}},
+   {"name":"마른하늘 박치기","effect":"155% 피해와 무력화 50, 0.5초 멈춤","power":1.15,"fx":{"shape":"thrust","tone":"thunder","size":3,"count":2,"detail":"sparks"}},
+   {"name":"천둥산 산사태","effect":"적 앞줄에 130% 피해와 무력화 55","power":1.3,"fx":{"shape":"quake","tone":"thunder","size":3,"count":4,"detail":"shards","shake":true}}]},
+  {"no":18,"key":"jiri","names":["지리","번개뱀장어","뇌해의 장룡"],"element":"번개","role":"공격","rarity":"희귀","motif":"번개를 감은 긴 물뱀","desc":"젖은 땅 위를 헤엄친다. 화가 나면 몸의 무늬가 하얗게 탄다.","skills":[
+   {"name":"감전 휘감기","effect":"적 하나에 150% 피해와 1초 멈춤, 무력화 25","power":1.0,"fx":{"shape":"bind","tone":"thunder","size":2,"count":2,"detail":"sparks"}},
+   {"name":"겹감전 휘감기","effect":"적 하나에 170% 피해와 1.1초 멈춤, 무력화 28, 옆 적에게 감전 40% 피해","power":1.15,"fx":{"shape":"bind","tone":"thunder","size":3,"count":3,"detail":"sparks"}},
+   {"name":"뇌해 소용돌이","effect":"적 앞줄에 150% 피해와 0.8초 멈춤, 무력화 30","power":1.3,"fx":{"shape":"vortex","tone":"thunder","size":3,"count":3,"detail":"sparks","shake":true}}]},
+  {"no":19,"key":"chiru","names":["치루","섬광살쾡이","벽력의 추적자"],"element":"번개","role":"공격","rarity":"일반","motif":"번개 꼬리의 살쾡이","desc":"눈으로 좇으면 늘 한 걸음 앞에 있다. 꼬리 끝이 먼저 반짝인다.","skills":[
+   {"name":"섬광 할퀴기","effect":"적 뒷줄에 130% 피해와 출혈 4초","power":1.0,"fx":{"shape":"slash","tone":"thunder","size":2,"count":3,"detail":"sparks"}},
+   {"name":"잔상 할퀴기","effect":"적 뒷줄에 145% 피해와 출혈 5초, 1초 동안 회피","power":1.15,"fx":{"shape":"slash","tone":"thunder","size":3,"count":4,"detail":"sparks"}},
+   {"name":"벽력 추격","effect":"적 뒷줄부터 차례로 80% 피해를 4번, 출혈 5초","power":1.3,"fx":{"shape":"bolt","tone":"thunder","size":3,"count":4,"detail":"sparks","flash":true}}]},
+  {"no":20,"key":"pajik","names":["파직","뇌광조","폭풍을 부르는 뇌조왕"],"element":"번개","role":"공격","rarity":"희귀","motif":"날개를 펼친 뇌조","desc":"폭풍 구름 속에서 알을 품는다. 깃을 털면 불티가 튄다.","skills":[
+   {"name":"낙뢰 세례","effect":"적 모두에게 85% 피해","power":1.0,"fx":{"shape":"rain","tone":"thunder","size":2,"count":5,"detail":"feathers"}},
+   {"name":"겹벼락 세례","effect":"적 모두에게 95% 피해, 무력화 12","power":1.15,"fx":{"shape":"rain","tone":"thunder","size":3,"count":6,"detail":"feathers"}},
+   {"name":"뇌조왕의 노여움","effect":"적 모두에게 110% 피해, 맞은 적은 2초 동안 행동 간격 +15%","power":1.3,"fx":{"shape":"summon","tone":"thunder","size":3,"count":1,"detail":"feathers","shake":true,"flash":true}}]},
+  {"no":21,"key":"uru","names":["우르","자철 거인","낙뢰를 삼킨 거신"],"element":"번개","role":"수호","rarity":"희귀","motif":"떠 있는 주먹의 돌거인","desc":"벼락 맞은 바위가 일어섰다. 두 주먹은 몸에 붙지 않고 따라다닌다.","skills":[
+   {"name":"자력 장벽","effect":"팀 피해 -25%, 4초","power":1.0,"fx":{"shape":"shield","tone":"thunder","size":2,"count":3,"detail":"shards"}},
+   {"name":"자철 방진","effect":"4초 동안 팀 피해 -28%, 막은 피해로 신성력 10","power":1.15,"fx":{"shape":"shield","tone":"thunder","size":3,"count":4,"detail":"shards"}},
+   {"name":"거신의 자력장","effect":"5초 동안 팀 피해 -28%, 끝날 때 적 모두에게 70% 피해","power":1.3,"fx":{"shape":"quake","tone":"steel","size":3,"count":2,"detail":"sparks","shake":true}}]},
+  {"no":22,"key":"kiri","names":["키리","전격 집게벌레","뇌창의 갑주장"],"element":"번개","role":"수호","rarity":"일반","motif":"번개 집게의 갑충","desc":"집게 사이에 불꽃이 늘 튄다. 한 번 문 것은 천둥이 칠 때까지 놓지 않는다.","skills":[
+   {"name":"전격 집게","effect":"130% 피해와 1.5초 멈춤, 무력화 35","power":1.0,"fx":{"shape":"bind","tone":"steel","size":2,"count":2,"detail":"sparks"}},
+   {"name":"불꽃 튀는 집게","effect":"145% 피해와 1.7초 멈춤, 무력화 38, 대상의 보호막 제거","power":1.15,"fx":{"shape":"bind","tone":"steel","size":3,"count":3,"detail":"sparks"}},
+   {"name":"갑주장의 뇌창","effect":"170% 피해와 1.7초 멈춤, 무력화 45","power":1.3,"fx":{"shape":"thrust","tone":"thunder","size":3,"count":1,"detail":"sparks","shake":true,"flash":true}}]},
+  {"no":23,"key":"monggu","names":["몽구","먹구름 정령","천둥구름의 화신"],"element":"번개","role":"치유","rarity":"일반","motif":"번개를 품은 구름 정령","desc":"비를 뿌려 열을 식혀 준다. 기분이 상하면 작은 번개를 떨어뜨린다.","skills":[
+   {"name":"씻는 소나기","effect":"팀 8% 회복과 해로운 효과 하나 제거","power":1.0,"fx":{"shape":"rain","tone":"water","size":2,"count":6,"detail":"bubbles"}},
+   {"name":"시원한 장대비","effect":"팀 9% 회복, 해로운 효과 하나 제거, 화상 면역 3초","power":1.15,"fx":{"shape":"rain","tone":"water","size":3,"count":7,"detail":"bubbles"}},
+   {"name":"천둥구름의 눈물","effect":"팀 11% 회복, 해로운 효과 하나 제거, 적 하나에 90% 낙뢰","power":1.3,"fx":{"shape":"heal","tone":"thunder","size":3,"count":4,"detail":"bubbles","flash":true}}]},
+  {"no":24,"key":"rin","names":["린","뇌운각수","맹세의 뇌린"],"element":"번개","role":"치유","rarity":"전설","motif":"뿔 하나의 뇌운 짐승","desc":"옛 원정대의 여왕 세르피나가 맹세를 나눈 짐승. 물에 잠긴 왕도를 지금도 밤마다 맴돈다.","skills":[
+   {"name":"맹세의 뇌광","effect":"체력 낮은 둘을 16%씩 회복하고 보호막 8%","power":1.0,"fx":{"shape":"heal","tone":"thunder","size":2,"count":2,"detail":"sparks"}},
+   {"name":"두 겹 맹세","effect":"체력 낮은 둘을 18%씩 회복하고 보호막 9%","power":1.15,"fx":{"shape":"heal","tone":"thunder","size":3,"count":3,"detail":"sparks"}},
+   {"name":"잠긴 왕도의 서약","effect":"팀 전체 11% 회복하고 보호막 9%","power":1.3,"fx":{"shape":"aura","tone":"thunder","size":3,"count":3,"detail":"runes","flash":true}}]},
+  {"no":25,"key":"pio","names":["피오","깃갈기 사자","창공의 수리사자"],"element":"바람","role":"수호","rarity":"희귀","motif":"날개 달린 어린 맹수","desc":"높은 곳이 아니면 잠들지 않는다. 울음소리에 구름이 갈라진다.","skills":[
+   {"name":"창공의 포효","effect":"앞줄에 보호막 14%, 적 앞줄 공격 -15%","power":1.0,"fx":{"shape":"wave","tone":"wind","size":2,"count":1,"detail":"feathers"}},
+   {"name":"높은 하늘 포효","effect":"앞줄에 보호막 15%, 적 앞줄 공격 -17%, 0.5초 주춤","power":1.15,"fx":{"shape":"wave","tone":"wind","size":3,"count":2,"detail":"feathers"}},
+   {"name":"수리사자의 급선회","effect":"팀에 보호막 12%, 적 모두의 공격 -15%","power":1.3,"fx":{"shape":"vortex","tone":"wind","size":3,"count":2,"detail":"feathers","shake":true}}]},
+  {"no":26,"key":"hwiri","names":["휘리","고리깃뱀","태풍을 감은 우익사"],"element":"바람","role":"수호","rarity":"일반","motif":"몸을 둥글게 만 깃뱀","desc":"제 꼬리를 쫓아 돌면 작은 회오리가 생긴다.","skills":[
+   {"name":"회오리 고리","effect":"적 하나를 2초 묶고 무력화 35","power":1.0,"fx":{"shape":"bind","tone":"wind","size":2,"count":2,"detail":"feathers"}},
+   {"name":"겹회오리 고리","effect":"적 하나를 2.2초 묶고 무력화 40, 옆 적 0.5초 묶음","power":1.15,"fx":{"shape":"bind","tone":"wind","size":3,"count":3,"detail":"feathers"}},
+   {"name":"태풍의 눈동자","effect":"적 앞줄을 1.5초 묶고 무력화 45","power":1.3,"fx":{"shape":"vortex","tone":"ice","size":3,"count":4,"detail":"smoke","shake":true}}]},
+  {"no":27,"key":"kaya","names":["카야","풍인 사마귀","칼바람의 처형자"],"element":"바람","role":"공격","rarity":"일반","motif":"낫 팔의 사마귀","desc":"팔을 휘두른 뒤 한참 있다가 풀잎이 떨어진다.","skills":[
+   {"name":"바람 낫","effect":"적 하나에 160% 피해와 출혈 5초","power":1.0,"fx":{"shape":"slash","tone":"wind","size":2,"count":2,"detail":"none"}},
+   {"name":"쌍낫 바람","effect":"적 하나에 180% 피해와 출혈 5초, 처치하면 다음 적에게 60% 피해","power":1.15,"fx":{"shape":"slash","tone":"wind","size":3,"count":3,"detail":"none"}},
+   {"name":"처형자의 늦은 칼날","effect":"적 하나에 200% 피해, 1초 뒤 같은 자리를 다시 베어 40% 피해","power":1.3,"fx":{"shape":"mark","tone":"wind","size":3,"count":2,"detail":"smoke","flash":true}}]},
+  {"no":28,"key":"narae","names":["나래","질풍매","구름을 가르는 천익"],"element":"바람","role":"공격","rarity":"일반","motif":"긴 날개의 매","desc":"땅에 내려앉는 모습을 본 이가 드물다.","skills":[
+   {"name":"급강하 일격","effect":"체력이 가장 낮은 적에게 240% 피해","power":1.0,"fx":{"shape":"thrust","tone":"wind","size":2,"count":1,"detail":"feathers"}},
+   {"name":"구름 뚫기","effect":"체력이 가장 낮은 적에게 275% 피해, 그 적의 보호막 무시","power":1.15,"fx":{"shape":"thrust","tone":"wind","size":3,"count":2,"detail":"feathers"}},
+   {"name":"천익의 일직선","effect":"체력이 가장 낮은 적에게 310% 피해, 처치하면 신성력 50","power":1.3,"fx":{"shape":"beam","tone":"wind","size":3,"count":1,"detail":"feathers","shake":true,"flash":true}}]},
+  {"no":29,"key":"neoul","names":["너울","구름바다가오리","운해의 항해자"],"element":"바람","role":"치유","rarity":"희귀","motif":"하늘을 나는 가오리","desc":"구름바다를 헤엄친다. 등에 타면 바람 소리가 들리지 않는다.","skills":[
+   {"name":"순풍","effect":"팀 8초 동안 초당 1.3% 회복","power":1.0,"fx":{"shape":"heal","tone":"wind","size":2,"count":2,"detail":"bubbles"}},
+   {"name":"잔잔한 순풍","effect":"팀 8초 동안 초당 1.45% 회복, 행동 간격 -3%","power":1.15,"fx":{"shape":"heal","tone":"wind","size":3,"count":3,"detail":"bubbles"}},
+   {"name":"운해의 물마루","effect":"팀 8초 동안 초당 1.6% 회복, 시작할 때 보호막 8%","power":1.3,"fx":{"shape":"wave","tone":"water","size":3,"count":3,"detail":"smoke"}}]},
+  {"no":30,"key":"dori","names":["도리","돌개 정령","천공을 휘젓는 풍마"],"element":"바람","role":"공격","rarity":"희귀","motif":"회오리 몸의 정령","desc":"문틈만 있으면 어디든 들어간다. 웃음소리가 휘파람처럼 난다.","skills":[
+   {"name":"돌개 폭풍","effect":"적 모두에게 80% 피해와 무력화 20","power":1.0,"fx":{"shape":"vortex","tone":"wind","size":2,"count":2,"detail":"smoke"}},
+   {"name":"휘파람 돌개","effect":"적 모두에게 90% 피해와 무력화 23, 적 하나를 뒤로 밀침","power":1.15,"fx":{"shape":"vortex","tone":"wind","size":3,"count":3,"detail":"smoke"}},
+   {"name":"풍마의 장난판","effect":"적 모두에게 100% 피해, 무력화 26, 적 둘의 자리를 바꿈","power":1.3,"fx":{"shape":"swarm","tone":"wind","size":3,"count":5,"detail":"leaves","shake":true}}]},
+  {"no":31,"key":"ara","names":["아라","바람꼬리 여우","만풍의 영호"],"element":"바람","role":"치유","rarity":"일반","motif":"꼬리가 늘어나는 여우","desc":"꼬리 하나마다 다른 바람을 기억한다.","skills":[
+   {"name":"맑은 바람","effect":"팀의 해로운 효과 제거와 6% 회복","power":1.0,"fx":{"shape":"aura","tone":"wind","size":2,"count":2,"detail":"leaves"}},
+   {"name":"두 꼬리 바람","effect":"팀의 해로운 효과 제거와 7% 회복, 2초 동안 행동 간격 -5%","power":1.15,"fx":{"shape":"aura","tone":"wind","size":3,"count":3,"detail":"leaves"}},
+   {"name":"아홉 갈래 영풍","effect":"팀의 해로운 효과 제거와 9% 회복, 4초 동안 회피 10%","power":1.3,"fx":{"shape":"swarm","tone":"light","size":3,"count":8,"detail":"sparks"}}]},
+  {"no":32,"key":"bia","names":["비아","백익 비룡","새벽바람의 고룡"],"element":"바람","role":"수호","rarity":"전설","motif":"흰 날개의 비룡","desc":"옛 원정대의 성녀 에일린이 기도하던 탑의 용. 얼어붙은 주인 곁의 눈을 날갯짓으로 쓸어 낸다.","skills":[
+   {"name":"새벽의 날개","effect":"팀에 보호막 15%와 해로운 효과 하나 제거","power":1.0,"fx":{"shape":"shield","tone":"wind","size":2,"count":1,"detail":"feathers"}},
+   {"name":"흰 날개 장막","effect":"팀에 보호막 16%와 해로운 효과 둘 제거","power":1.15,"fx":{"shape":"shield","tone":"wind","size":3,"count":2,"detail":"feathers"}},
+   {"name":"고룡의 새벽 숨결","effect":"팀에 보호막 18%, 해로운 효과 모두 제거, 적 앞줄에 70% 피해","power":1.3,"fx":{"shape":"breath","tone":"light","size":3,"count":3,"detail":"snow","flash":true}}]},
+  {"no":33,"key":"kkamu","names":["까무","잿불늑대","겁화의 늑대왕"],"element":"불꽃","role":"공격","rarity":"일반","motif":"불씨 품은 재 늑대","desc":"몸속 불씨는 반가울 때 밝아진다. 다 자라면 갈기가 꺼지지 않는 불이 된다.","skills":[
+   {"name":"불씨 질주","effect":"180% 피해와 화상 3초","power":1.0,"fx":{"shape":"thrust","tone":"flame","size":2,"count":2,"detail":"embers"}},
+   {"name":"타오르는 질주","effect":"205% 피해와 화상 4초, 지나간 앞줄에 40% 피해","power":1.15,"fx":{"shape":"thrust","tone":"flame","size":3,"count":3,"detail":"embers"}},
+   {"name":"겁화의 울부짖음","effect":"적 모두에게 100% 피해와 화상 4초","power":1.3,"fx":{"shape":"wave","tone":"flame","size":3,"count":3,"detail":"embers","shake":true}}]},
+  {"no":34,"key":"hoya","names":["호야","등불지기 짐승","꺼지지 않는 성화수"],"element":"불꽃","role":"수호","rarity":"전설","motif":"성화를 진 짐승","desc":"옛 원정대의 투사 브란덱이 밤길마다 앞세운 짐승. 주인이 싸움밖에 모르게 된 뒤에도 등의 불을 지키고 있다.","skills":[
+   {"name":"성화의 길","effect":"팀 피해 -15%, 5초, 팀에 보호막 6%","power":1.0,"fx":{"shape":"aura","tone":"flame","size":2,"count":2,"detail":"embers"}},
+   {"name":"밝아진 성화길","effect":"팀 피해 -17%, 5초, 팀에 보호막 8%","power":1.15,"fx":{"shape":"aura","tone":"flame","size":3,"count":3,"detail":"embers"}},
+   {"name":"성화수의 등불 행렬","effect":"팀 피해 -18%, 6초, 보호막 9%, 적의 회복 감소 3초","power":1.3,"fx":{"shape":"summon","tone":"gold","size":3,"count":5,"detail":"embers","flash":true}}]},
+  {"no":35,"key":"chika","names":["치카","불꽃두루미","홍련의 봉황"],"element":"불꽃","role":"공격","rarity":"희귀","motif":"불씨 볏의 두루미","desc":"한쪽 다리로 서서 불씨를 아낀다. 다 자라면 꽁지가 불길이 된다.","skills":[
+   {"name":"홍련의 일격","effect":"250% 피해, 자신 체력 5% 소모","power":1.0,"fx":{"shape":"slash","tone":"flame","size":2,"count":1,"detail":"feathers"}},
+   {"name":"홍련 두 날개","effect":"285% 피해, 자신 체력 5% 소모, 화상 3초","power":1.15,"fx":{"shape":"slash","tone":"flame","size":3,"count":2,"detail":"feathers"}},
+   {"name":"봉황의 불지옥","effect":"250% 피해와 옆 적 모두에게 70% 피해, 자신 체력 5% 소모","power":1.3,"fx":{"shape":"burst","tone":"flame","size":3,"count":5,"detail":"feathers","shake":true,"flash":true}}]},
+  {"no":36,"key":"bugeul","names":["부글","화산고둥","용암산의 패각왕"],"element":"불꽃","role":"수호","rarity":"일반","motif":"화산을 진 고둥","desc":"천천히 걷지만 지나간 땅은 오래 따뜻하다. 화가 나면 꼭대기가 끓는다.","skills":[
+   {"name":"화산재 연막","effect":"적 공격 15% 빗나감, 5초","power":1.0,"fx":{"shape":"breath","tone":"steel","size":2,"count":1,"detail":"smoke"}},
+   {"name":"짙은 화산재","effect":"5초 동안 적 공격 17% 빗나감, 적에게 초당 5% 화상","power":1.15,"fx":{"shape":"breath","tone":"steel","size":3,"count":2,"detail":"smoke"}},
+   {"name":"패각왕의 분연","effect":"6초 동안 적 공격 18% 빗나감, 시작할 때 적 모두에게 80% 피해","power":1.3,"fx":{"shape":"quake","tone":"flame","size":3,"count":2,"detail":"smoke","shake":true}}]},
+  {"no":37,"key":"tadak","names":["타닥","숯갑충","흑요의 화갑장"],"element":"불꽃","role":"수호","rarity":"희귀","motif":"숯 갑옷의 갑충","desc":"걸을 때 장작 타는 소리가 난다. 갈라진 등 사이로 속불이 비친다.","skills":[
+   {"name":"속불 폭발","effect":"받은 피해의 25%를 적 모두에게, 화상 3초","power":1.0,"fx":{"shape":"burst","tone":"dark","size":2,"count":3,"detail":"embers"}},
+   {"name":"흑요 속불","effect":"받은 피해의 28%를 적 모두에게, 화상 4초","power":1.15,"fx":{"shape":"burst","tone":"dark","size":3,"count":4,"detail":"embers"}},
+   {"name":"화갑장의 갑옷 개방","effect":"받은 피해의 32%를 적 모두에게, 화상 4초, 자신에게 보호막 10%","power":1.3,"fx":{"shape":"wave","tone":"dark","size":3,"count":2,"detail":"embers","shake":true,"flash":true}}]},
+  {"no":38,"key":"moya","names":["모야","연무표범","잿안개의 환영왕"],"element":"불꽃","role":"치유","rarity":"희귀","motif":"연기 꼬리의 표범","desc":"문을 닫아도 어느새 곁에 있다. 꼬리를 잡으면 빈손만 남는다.","skills":[
+   {"name":"연무의 품","effect":"아군 하나 18% 회복과 1초 숨기","power":1.0,"fx":{"shape":"mark","tone":"dark","size":2,"count":2,"detail":"smoke"}},
+   {"name":"짙은 연무","effect":"아군 하나 20% 회복과 1.2초 숨기","power":1.15,"fx":{"shape":"mark","tone":"dark","size":3,"count":3,"detail":"smoke"}},
+   {"name":"환영왕의 안개 장터","effect":"아군 둘을 13%씩 회복하고 1초 숨기","power":1.3,"fx":{"shape":"aura","tone":"dark","size":3,"count":4,"detail":"smoke"}}]},
+  {"no":39,"key":"buru","names":["부루","화염멧돼지","분화의 대지파쇄자"],"element":"불꽃","role":"공격","rarity":"일반","motif":"등에 불이 선 멧돼지","desc":"배가 고프면 등의 불이 커진다. 한번 달리면 벽을 보고도 멈추지 않는다.","skills":[
+   {"name":"분화 돌진","effect":"적 앞줄에 110% 피해와 화상 4초, 회복 감소 4초","power":1.0,"fx":{"shape":"quake","tone":"flame","size":2,"count":2,"detail":"embers"}},
+   {"name":"용암 발굽","effect":"적 앞줄에 125% 피해와 화상 5초, 회복 감소 4초, 무력화 10","power":1.15,"fx":{"shape":"quake","tone":"flame","size":3,"count":3,"detail":"embers"}},
+   {"name":"대지 파쇄 분화","effect":"적 앞줄에 140% 피해, 뒷줄에 50% 피해, 화상 5초","power":1.3,"fx":{"shape":"burst","tone":"gold","size":3,"count":6,"detail":"embers","shake":true,"flash":true}}]},
+  {"no":40,"key":"sara","names":["사라","불도롱뇽","용암을 마시는 화룡"],"element":"불꽃","role":"치유","rarity":"일반","motif":"불꽃 볏의 도롱뇽","desc":"식은 재 속에서 잠을 잔다. 꼬리의 불이 곁의 상처를 지져 아물게 한다.","skills":[
+   {"name":"온기의 불꽃","effect":"팀 7% 회복과 공격 +6%, 4초","power":1.0,"fx":{"shape":"heal","tone":"flame","size":2,"count":2,"detail":"embers"}},
+   {"name":"달군 온기","effect":"팀 8% 회복과 공격 +7%, 4초, 화상 제거","power":1.15,"fx":{"shape":"heal","tone":"flame","size":3,"count":3,"detail":"embers"}},
+   {"name":"용암 삼킨 숨","effect":"팀 9% 회복과 공격 +8%, 5초, 적 앞줄에 60% 피해","power":1.3,"fx":{"shape":"breath","tone":"flame","size":3,"count":2,"detail":"embers","shake":true}}]}
+]

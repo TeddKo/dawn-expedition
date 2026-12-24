@@ -1,0 +1,36 @@
+{
+ "_rule": "이름은 지형 앞말 + 틀의 noun, 색은 지형 tone. 중간보스는 normal 2개와 big 1개, 보스는 normal 2개, big 1개, phase 1개(체력 50% 이하)를 겹치지 않게 고른다. 고르는 난수는 세계 시드와 땅 id로만 만들고 이름 값의 난수와 섞지 않는다. 바로 앞 땅과 지형이 다르므로 앞말이 겹치지 않는다.",
+ "biomes": {
+  "바다": {"tone":"water","words":["소금기","밀물","산호","난파선"]},
+  "초원": {"tone":"wind","words":["들바람","풀씨","지평선","민들레"]},
+  "숲": {"tone":"forest","words":["이끼","덩굴","옹이","송진"]},
+  "지하": {"tone":"dark","words":["땅속","갱도","석순","두더지굴"]},
+  "설원": {"tone":"ice","words":["서리","눈더미","고드름","빙하"]},
+  "사막": {"tone":"gold","words":["모래","신기루","뙤약볕","선인장"]},
+  "폐허": {"tone":"steel","words":["녹슨","허물어진","먼지","빈터"]},
+  "하늘": {"tone":"light","words":["구름","별자리","무지개","새벽녘"]},
+  "늪": {"tone":"blood","words":["진흙","갈대","독안개","거머리"]},
+  "화산": {"tone":"flame","words":["화산재","용암","그을음","유황"]}
+ },
+ "templates": {
+  "normal": [
+   {"noun":"일격","effect":"하나에 195% 피해","fx":{"shape":"slash","size":3,"count":1,"detail":"sparks"}},
+   {"noun":"창날","effect":"뒷줄 하나에 175% 피해","fx":{"shape":"thrust","size":3,"count":2,"detail":"shards"}},
+   {"noun":"사격","effect":"무작위 아군에게 35% 피해를 4번","fx":{"shape":"shot","size":3,"count":4,"detail":"sparks"}},
+   {"noun":"파문","effect":"팀 전체에 65% 피해와 행동 간격 +10% 3초","fx":{"shape":"wave","size":3,"count":2,"detail":"none"}},
+   {"noun":"올가미","effect":"하나를 1.5초 묶고 130% 피해","fx":{"shape":"bind","size":3,"count":1,"detail":"runes"}},
+   {"noun":"껍질","effect":"자신에게 보호막 15%","fx":{"shape":"shield","size":3,"count":2,"detail":"sparks"}},
+   {"noun":"무리","effect":"무작위 아군에게 25% 피해를 6번","fx":{"shape":"swarm","size":3,"count":6,"detail":"smoke"}},
+   {"noun":"숨결","effect":"앞줄에 85% 피해와 회복 감소 3초","fx":{"shape":"breath","size":3,"count":1,"detail":"smoke"}}],
+  "big": [
+   {"noun":"대폭발","effect":"힘을 모은 뒤 팀 전체에 250% 피해. 무력화하면 취소","telegraph":true,"fx":{"shape":"burst","size":4,"count":6,"detail":"sparks","shake":true,"flash":true}},
+   {"noun":"대지진","effect":"발을 높이 든 뒤 팀 전체에 260% 피해. 무력화하면 취소","telegraph":true,"fx":{"shape":"quake","size":4,"count":3,"detail":"shards","shake":true,"flash":true}},
+   {"noun":"큰 소용돌이","effect":"두 팔을 벌린 뒤 팀 전체에 240% 피해. 무력화하면 취소","telegraph":true,"fx":{"shape":"vortex","size":4,"count":5,"detail":"smoke","shake":true,"flash":true}},
+   {"noun":"광선","effect":"눈을 감고 빛을 모은 뒤 팀 전체에 270% 피해. 무력화하면 취소","telegraph":true,"fx":{"shape":"beam","size":4,"count":2,"detail":"runes","shake":true,"flash":true}}],
+  "phase": [
+   {"noun":"폭우","effect":"팀 전체에 90% 피해를 주고 보호막을 걷어 냄","fx":{"shape":"rain","size":4,"count":8,"detail":"sparks","shake":true}},
+   {"noun":"군단","effect":"부하 셋을 불러 10초 동안 함께 싸움","fx":{"shape":"summon","size":4,"count":3,"detail":"bones","flash":true}},
+   {"noun":"낙인","effect":"아군 둘이 받는 피해 +15% 5초","fx":{"shape":"mark","size":4,"count":2,"detail":"runes","flash":true}},
+   {"noun":"격노","effect":"8초 동안 공격 +30%","fx":{"shape":"aura","size":4,"count":3,"detail":"embers","shake":true}}]
+ }
+}
