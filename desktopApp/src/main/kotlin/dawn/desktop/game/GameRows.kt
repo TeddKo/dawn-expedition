@@ -63,7 +63,8 @@ fun ActionRow(
         if (armed) words.again else action.button,
         action.enabled,
     ) {
-        if (warning != null && !armed) armed = true else play(action.command)
+        armed = warning != null && !armed
+        if (!armed) play(action.command)
     }
 }
 

@@ -4,7 +4,6 @@ import dawn.desktop.game.GameView
 import dawn.desktop.game.spritesOf
 import dawn.desktop.statusbar.bossArtNamed
 import dawn.desktop.statusbar.bossArtOf
-import dawn.desktop.text.Blocker
 import dawn.desktop.text.Strings
 
 private const val TOP_FLOOR = 100
@@ -65,7 +64,7 @@ private fun leaderSprites(game: GameView): List<String> =
     ]?.toList().orEmpty()
 
 private fun throneLocked(game: GameView): Boolean =
-    game.state.thrones == 0 && game.state.gates == 0 && blockerOf(game) != Blocker.Throne
+    game.state.thrones == 0 && game.state.gates == 0 && !throneOpen(game)
 
 private fun openWorldLand(game: GameView) =
     game.state.world

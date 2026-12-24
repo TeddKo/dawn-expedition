@@ -35,11 +35,23 @@ import dawn.core.SPRITE_SIZE
 val LocalClickClock = staticCompositionLocalOf<() -> Long> { { System.nanoTime() / NANOS_PER_MILLI } }
 
 private const val NANOS_PER_MILLI = 1_000_000
-private const val SETTLE_MILLIS = 400
+
+/** 두 번 누름의 둘째를 버리는 시간. */
+const val SETTLE_MILLIS = 400L
 
 private val CELL_PICTURE = 48.dp
 private val PORTRAIT_PICTURE = 96.dp
 private val cellShape = RoundedCornerShape(8.dp)
+
+/** [key]가 나타나거나 바뀐 뒤 [SETTLE_MILLIS]가 지났는지. */
+@Composable
+fun rememberSettled(key: Any?): () -> Boolean {
+    val clock = LocalClickClock.current
+    return remember(key, clock) {
+        val since = clock();
+        { clock() - since >= SETTLE_MILLIS }
+    }
+}
 
 /**
  * 이름과 설명 오른쪽에 단추 하나를 둔 줄. 단추를 누를 수 없는 까닭은 [detail]에 적음.
@@ -55,9 +67,8 @@ fun AppAction(
     picture: ImageBitmap? = null,
     onClick: () -> Unit,
 ) {
-    val clock = LocalClickClock.current
-    val since = remember(button) { clock() }
-    val press = { if (clock() - since >= SETTLE_MILLIS) onClick() }
+    val settled = rememberSettled(button)
+    val press = { if (settled()) onClick() }
     when (LocalUiStyle.current) {
         UiStyle.Mac -> {
             val pictures = remember(picture) { listOfNotNull(picture?.let(::pngOf)) }

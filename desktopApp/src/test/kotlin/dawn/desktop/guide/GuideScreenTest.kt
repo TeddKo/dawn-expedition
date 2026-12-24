@@ -92,6 +92,36 @@ class GuideScreenTest {
         }
 
     @Test
+    fun `고르기를 두 번 눌러도 다음 쪽의 값까지 고르지 않는다`() {
+        var now = 0L
+        NativeScene(clock = { now }) {
+            PopupContent(state, { 0 }, actions, FakeSystemServices(), PopupScreen.Usage)
+        }.use { popup ->
+            popup.act(KoStrings.hireFirst)
+            now += 400
+            popup.act(KoStrings.next)
+            now += 400
+            popup.act("여성")
+            now += 100
+            popup.act("모습 2")
+            assertEquals("모습", popup.title())
+            now += 300
+            popup.act("모습 2")
+            now += 100
+            popup.act("궁수")
+            assertEquals("직업", popup.title())
+        }
+    }
+
+    @Test
+    fun `다듬으면 빈 이름으로는 다음으로 가지 못한다`(): Unit =
+        popup().use { popup ->
+            popup.act(KoStrings.hireFirst)
+            popup.type("e" + Char(0x301).toString().repeat(20))
+            assertEquals(false, popup.node(KoStrings.next).data.enabled)
+        }
+
+    @Test
     fun `뒤로 가면 고른 값이 남고 첫 쪽에서 뒤로 가면 아무것도 만들지 않고 나간다`(): Unit =
         popup().use { popup ->
             popup.act(KoStrings.hireFirst)

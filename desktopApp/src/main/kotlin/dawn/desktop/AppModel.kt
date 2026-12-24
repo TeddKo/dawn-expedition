@@ -38,6 +38,7 @@ import dawn.desktop.game.stamped
 import dawn.desktop.settings.AppSettings
 import dawn.desktop.settings.SettingsStore
 import dawn.desktop.text.text
+import dawn.desktop.ui.SETTLE_MILLIS
 import dawn.desktop.update.InstallPhase
 import dawn.desktop.update.InstallResult
 import dawn.desktop.update.Offer
@@ -183,13 +184,14 @@ class AppModel(
     /**
      * 직접 도전. [boss]가 null이면 앞을 막은 지역 보스, 아니면 이긴 보스와 다시.
      *
-     * 앞선 도전의 결과가 나오기 전에 누른 것은 버림.
+     * 두 번 누름에 도전권을 두 장 쓰지 않도록, 앞선 도전의 결과가 나오고 [SETTLE_MILLIS]가 지나기 전에 누른 것은 버림.
      */
     suspend fun challenge(boss: String?) {
         if (!challenging.tryLock()) return
         try {
             play { usage, now -> challenge(boss, usage, now) }
             mutableState.update { stateOf(it.settings, it) }
+            delay(SETTLE_MILLIS)
         } finally {
             challenging.unlock()
         }

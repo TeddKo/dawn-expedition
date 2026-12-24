@@ -69,16 +69,22 @@ private fun bossWaiting(game: GameView): Boolean {
     return state.stage % game.content.economy.stages.region == 0 && state.stage !in state.cleared
 }
 
+/** 여섯 땅을 마쳐 이번 난이도의 왕좌에 오를 차례인지. */
+fun throneOpen(game: GameView): Boolean {
+    val state = game.state
+    val per = game.content.economy.stages.perDifficulty
+    return state.stage % per == 0 && state.stage in state.cleared && state.stage / per > state.thrones
+}
+
 /** 원정 앞을 막은 것. 잘 나아가고 있으면 null. */
 fun blockerOf(game: GameView): Blocker? {
     val state = game.state
-    val per = game.content.economy.stages.perDifficulty
     return when {
         game.lineup.isEmpty() -> {
             Blocker.NoFighters
         }
 
-        state.stage % per == 0 && state.stage in state.cleared && state.stage / per > state.thrones -> {
+        throneOpen(game) -> {
             Blocker.Throne
         }
 

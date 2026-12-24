@@ -11,6 +11,7 @@ import dawn.desktop.game.spritesOf
 import dawn.desktop.statusbar.bannerOf
 import dawn.desktop.statusbar.cachedBanners
 import dawn.desktop.statusbar.iconOf
+import dawn.desktop.text.Blocker
 import dawn.desktop.text.Language
 import dawn.desktop.text.stringsOf
 import dawn.desktop.ui.ControlScene
@@ -66,6 +67,19 @@ class QuestArtLogicTest {
             assertTrue(adventureIcon(it, empty).dim, "$it")
         }
         assertFalse(assertNotNull(pageBanner(QuestPage.Tower, late)).dim)
+    }
+
+    @Test
+    fun `모두 쉬는 중이어도 열린 왕좌는 잠기지 않는다`() {
+        val last = empty.content.economy.stages.perDifficulty
+        val resting =
+            empty.copy(
+                state = empty.state.copy(stage = last, cleared = setOf(last), thrones = 0, gates = 0),
+                lineup = emptyList(),
+            )
+
+        assertEquals(Blocker.NoFighters, blockerOf(resting))
+        assertFalse(assertNotNull(pageBanner(QuestPage.Throne, resting)).dim)
     }
 
     @Test

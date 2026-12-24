@@ -126,6 +126,9 @@ class SettledClickTest {
             now += 400
             scene.press()
             assertEquals(listOf<GameCommand>(Tidy(0)), played)
+            now += 60_000
+            scene.press()
+            assertEquals(1, played.size, "실행한 뒤에는 다시 확인부터 받음")
         }
     }
 

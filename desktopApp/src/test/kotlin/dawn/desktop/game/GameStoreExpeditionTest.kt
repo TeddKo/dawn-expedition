@@ -9,6 +9,7 @@ import dawn.core.game.encodeSave
 import dawn.core.usage.Tool
 import dawn.desktop.AppModel
 import dawn.desktop.settings.SettingsStore
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.joinAll
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
@@ -30,6 +31,16 @@ class GameStoreExpeditionTest {
         folder.resolve("game.json").writeText(encodeSave(state))
         return GameStore(folder, clock = { VIEW_NOW })
     }
+
+    private fun modelOf(game: GameStore) =
+        AppModel(
+            SettingsStore(folder.resolve("settings.json")),
+            collect = { usageOf() },
+            statusline = { emptyList() },
+            clock = { VIEW_NOW },
+            game = game,
+            zoneOffset = { 0 },
+        )
 
     private fun started(change: (GameState) -> GameState) = change(emptyGame().state)
 
@@ -64,15 +75,7 @@ class GameStoreExpeditionTest {
     fun `결과가 오기 전에 거듭 누른 도전은 한 번만 싸운다`() =
         runBlocking {
             val game = store(started { it.copy(stage = 20, tickets = 3, training = 3_000, autoBoss = false) })
-            val model =
-                AppModel(
-                    SettingsStore(folder.resolve("settings.json")),
-                    collect = { usageOf() },
-                    statusline = { emptyList() },
-                    clock = { VIEW_NOW },
-                    game = game,
-                    zoneOffset = { 0 },
-                )
+            val model = modelOf(game)
             model.refresh()
             model.challenge(null)
             val won = assertNotNull(game.state.value)
@@ -82,6 +85,24 @@ class GameStoreExpeditionTest {
             assertEquals(won.tickets - 1, game.state.value?.tickets)
             model.challenge(won.slain.single())
             assertEquals(won.tickets - 2, game.state.value?.tickets)
+        }
+
+    @Test
+    fun `결과가 바로 나와도 두 번 누름은 도전 한 번이다`() =
+        runBlocking {
+            val game = store(started { it.copy(stage = 20, tickets = 4, training = 3_000, autoBoss = false) })
+            val model = modelOf(game)
+            model.refresh()
+            model.challenge(null)
+            val won = assertNotNull(game.state.value)
+            val first = launch { model.challenge(won.slain.single()) }
+            while (game.state.value?.tickets == won.tickets) delay(1)
+            delay(100)
+
+            model.challenge(won.slain.single())
+
+            first.join()
+            assertEquals(won.tickets - 1, game.state.value?.tickets)
         }
 
     @Test

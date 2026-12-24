@@ -21,6 +21,7 @@ import dawn.desktop.ui.AppChoice
 import dawn.desktop.ui.AppScreen
 import dawn.desktop.ui.AppText
 import dawn.desktop.ui.AppTextField
+import dawn.desktop.ui.rememberSettled
 
 /** 모습을 고를 때는 직업을 아직 몰라 대신 보여주는 직업. */
 private const val LOOK_JOB = "swordsman"
@@ -93,7 +94,7 @@ private fun NextButton(
     name: TextFieldState,
     label: String,
     onClick: () -> Unit,
-) = AppButton(label, onClick, enabled = name.text.isNotBlank())
+) = AppButton(label, onClick, enabled = cutName(name.text.toString()).isNotEmpty())
 
 /** 쓴 글자 수와 한도. */
 @Composable
@@ -109,7 +110,12 @@ private fun Choices(
     text: Strings,
     onDraft: (GuideDraft) -> Unit,
 ) {
-    fun pick(chosen: GuideDraft) = onDraft(chosen.next())
+    val settled = rememberSettled(draft.page)
+
+    /** 두 번 누름의 둘째가 다음 쪽의 값을 고르지 않도록 방금 열린 쪽은 받지 않음. */
+    fun pick(chosen: GuideDraft) {
+        if (settled()) onDraft(chosen.next())
+    }
     when (draft.page) {
         GuidePage.Name -> {}
 

@@ -31,6 +31,10 @@ $start.RedirectStandardInput = $true
 $start.Arguments = ($args | Select-Object -Skip 2 | ForEach-Object {
     '"' + ($_ -replace '(\\*)"', '$1$1\"' -replace '(\\+)$', '$1$1') + '"'
 }) -join ' '
+# .NET Framework writes the BOM of the console encoding into the new process before any input.
+if ([Console]::InputEncoding.GetPreamble().Length) {
+    try { [Console]::InputEncoding = New-Object Text.UTF8Encoding $false } catch [IO.IOException] { }
+}
 $process = [Diagnostics.Process]::Start($start)
 try {
     $process.StandardInput.BaseStream.Write($bytes, 0, $bytes.Length)
